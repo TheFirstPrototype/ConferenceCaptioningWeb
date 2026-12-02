@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AES USA booth backdrop 8x3 ft</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* Design size 4800 x 1800 CSS px = 96 x 36 in at 50 px/in. Screenshot at device scale 3 = 14400 x 5400 px (150 dpi). */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#051826;--navy2:#193C5D;--cyan:#38bdf8;--slate:#CBD5E1}
+html,body{background:#222}
+body{font-family:Inter,"Helvetica Neue",Arial,sans-serif}
+#stage{transform-origin:0 0}
+#banner{position:relative;width:4800px;height:1800px;overflow:hidden;color:#fff;background:linear-gradient(100deg,rgba(5,24,38,.88) 0%,rgba(11,40,66,.82) 55%,rgba(25,60,93,.74) 100%),url(bg.jpg) center/cover,var(--navy)}
+.wave{position:absolute;inset:0;opacity:.16}
+.abs{position:absolute}
+.logo{left:125px;top:125px;height:170px;display:flex;align-items:center}
+.logo img{height:170px}
+.pill{right:1525px;top:170px;height:90px;padding:0 44px;border:5px solid var(--cyan);border-radius:50px;font-size:46px;font-weight:800;color:var(--cyan);display:flex;align-items:center;white-space:nowrap}
+.h{left:125px;top:320px;width:3200px;font-size:190px;font-weight:900;line-height:1;letter-spacing:0}
+.h em{font-style:normal;color:var(--cyan)}
+.sub{left:125px;top:765px;width:3170px;font-size:62px;font-weight:700;line-height:1.22;color:#fff}
+.try{left:125px;top:895px;width:3170px;height:120px;border-radius:30px;background:var(--cyan);color:var(--navy);font-size:68px;font-weight:900;display:flex;align-items:center;padding:0 50px;letter-spacing:0}
+.card{position:absolute;top:1095px;width:770px;height:290px;padding:28px 38px;border:4px solid rgba(56,189,248,.7);border-radius:30px;background:rgba(5,24,38,.92)}
+.card h3{font-size:60px;font-weight:900;line-height:1.05;margin-bottom:12px;color:#fff}
+.card p{font-size:52px;font-weight:600;line-height:1.2;color:#fff}
+.trust{left:125px;top:1452px;width:3170px;height:135px;display:flex;align-items:center;gap:60px}
+.trust span{font-size:46px;font-weight:900;color:var(--cyan);letter-spacing:2px;text-transform:uppercase;white-space:nowrap;flex:none}
+.trust .lg{display:flex;align-items:center;justify-content:space-between;flex:1}
+.trust img{display:block;flex:none}
+.cta{left:3425px;top:125px;width:1250px;height:1355px}
+.cta .main{position:absolute;left:0;right:0;top:0;height:900px;border-radius:44px;background:#fff;color:var(--navy);text-align:center;padding:40px 50px 0}
+.cta .t{font-size:80px;font-weight:900;line-height:1;letter-spacing:0}
+.cta .t em{font-style:normal;color:#0369a1}
+.cta .np{margin-top:14px;font-size:46px;font-weight:700;color:#1e293b}
+.cta .main img{display:block;margin:18px auto 0;width:430px;height:430px}
+.cta .lab{margin-top:8px;font-size:46px;font-weight:800;line-height:1.1}
+.cta .url{font-size:48px;font-weight:800;color:#0369a1}
+.part{position:absolute;left:0;right:0;bottom:0;height:420px;border:5px solid var(--cyan);border-radius:44px;background:rgba(5,24,38,.95);color:#fff;padding:34px 44px}
+.part .tag{font-size:48px;font-weight:900;color:var(--cyan);letter-spacing:1px;text-transform:uppercase;margin-bottom:22px}
+.part .row{display:flex;gap:34px;align-items:center}
+.part img{width:250px;height:250px;background:#fff;padding:12px;border-radius:14px;flex:none}
+.part b{display:block;font-size:50px;line-height:1.1;margin-bottom:10px}
+.part u{text-decoration:none;display:block;font-size:44px;font-weight:800;color:var(--cyan)}
+/* preview-only overlays, never in the export */
+.guides{position:absolute;inset:0;pointer-events:none;display:none}
+body.g .guides{display:block}
+.guides .trim{position:absolute;inset:25px;border:3px dashed #ff4d4d}
+.guides .safe{position:absolute;inset:125px;border:3px dashed #ffd400}
+.guides .tbl{position:absolute;left:0;right:0;top:1500px;bottom:0;background:rgba(255,77,77,.18);color:#ff9a9a;font:800 40px Inter,sans-serif;padding:18px 40px}
+.guides i{position:absolute;width:44px;height:44px;border-radius:50%;background:#ff4d4d}
+#ui{position:sticky;top:0;z-index:9;background:#111;color:#eee;font:600 15px Inter,Arial,sans-serif;padding:10px 14px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+#ui button{font:inherit;padding:6px 12px;border-radius:8px;border:1px solid #666;background:#222;color:#fff;cursor:pointer}
+#ui small{color:#aaa;font-weight:500}
+.printonly #ui,.printonly .guides{display:none!important}
+@page{size:96in 36in;margin:0}
+@media print{#ui,.guides{display:none!important}html,body{background:none}#stage{transform:none!important;zoom:1.92}}
+</style></head><body>
+<div id="ui"><button onclick="document.body.classList.toggle('g')">Show / hide guides (G)</button>
+<small>Red dashed = 0.5 in trim, yellow dashed = 2.5 in safe zone, red dots = grommets every 24 in, red block = the bottom 6 in a table may hide. Guides are preview only; they are not in the exported file. Add <code>?print</code> to the URL for a clean full-size page.</small></div>
+<div id="stage"><div id="banner">
+<svg class="wave" viewBox="0 0 4800 1800" preserveAspectRatio="none" fill="none" stroke="#38bdf8" stroke-width="3">
+<path d="M0 1500 C 600 1300 1000 1700 1600 1500 S 2600 1300 3200 1500 S 4200 1700 4800 1450"/>
+<path d="M0 1560 C 600 1360 1000 1760 1600 1560 S 2600 1360 3200 1560 S 4200 1760 4800 1510"/>
+<path d="M0 1620 C 600 1420 1000 1820 1600 1620 S 2600 1420 3200 1620 S 4200 1820 4800 1570"/></svg>
+
+<div class="abs logo"><img src="https://conferencecaptioning.com/images/logo-white.svg" alt="ConferenceCaptioning"></div>
+<div class="abs pill">Supports your ADA and Section 508 access goals</div>
+
+<div class="abs h">Everyone in the room<br><em>understands, in their language.</em></div>
+<div class="abs sub">Live captions and translation in 50+ languages, with no venue Wi-Fi. Works alongside your interpreters.</div>
+<!-- Swappable per event: edit this text, or open the page with ?event=Your%20text -->
+<div class="abs try" id="ev" style="display: flex; justify-content: center; align-items: center;">Try live translated audio on headsets at our table</div>
+
+<div class="card" style="left:125px"><h3>No venue Wi-Fi</h3><p>Runs on a device in the room.</p></div>
+<div class="card" style="left:925px"><h3>Predictable pricing</h3><p>Unlimited events. Non‑profit discounts.</p></div>
+<div class="card" style="left:1725px"><h3>Works with your setup</h3><p>Your screens, headsets and CART.</p></div>
+<div class="card" style="left:2525px"><h3>Private, with a backup</h3><p>Audio stays in the room.</p></div>
+
+<div class="abs trust"><span>Trusted by</span><div class="lg"><img src="logos/sundance.png" style="height:130px" alt="Sundance Film Festival"><img src="logos/morial.png" style="height:130px" alt="Ernest N. Morial Convention Center"><img src="logos/omni.png" style="width:290px" alt="Omni Hotels &amp; Resorts"><img src="logos/ymca.png" style="height:120px" alt="YMCA"><img src="logos/msu.png" style="height:130px" alt="Michigan State University"><img src="logos/nohc.png" style="height:90px" alt="National Oral Health Conference"><img src="logos/aacc.png" style="height:90px" alt="American Arab Chamber of Commerce"></div></div>
+
+<div class="abs cta">
+ <div class="main">
+  <div class="t">Let’s brainstorm<br><em>your next event.</em></div>
+  <div class="np">Book a demo. Non-profit discounts.</div>
+  <img src="qr-demo.svg" alt="QR code to conferencecaptioning.com/demo">
+  <div class="lab">Scan to book a demo</div>
+  <div class="url">conferencecaptioning.com/demo</div>
+ </div>
+ <div class="part"><div class="tag">Not a buyer? Consultants &amp; planners</div>
+  <div class="row"><img src="qr-partner.svg" alt="QR code to conferencecaptioning.com/partner"><div><b>Earn referral revenue</b><u>conferencecaptioning.com/partner</u></div></div></div>
+</div>
+
+<div class="guides"><div class="trim"></div><div class="safe"></div><div class="tbl">Bottom 6 in: a table may cover this</div>
+<script>for(let x=100;x<4800;x+=1200){for(const y of [50,1750]){document.write('<i style="left:'+(x-22)+'px;top:'+(y-22)+'px"></i>')}}</script></div>
+</div></div>
+<script>
+const q=new URLSearchParams(location.search);if(q.get('event'))document.getElementById('ev').textContent=q.get('event');
+function fit(){if(q.has('print'))return;const s=Math.min(1,innerWidth/4800);document.getElementById('stage').style.transform='scale('+s+')';document.body.style.height=(1800*s+60)+'px'}
+if(q.has('print')){document.body.classList.add('printonly')}
+addEventListener('resize',fit);fit();addEventListener('keydown',e=>{if(e.key==='g')document.body.classList.toggle('g')});
+</script></body></html>

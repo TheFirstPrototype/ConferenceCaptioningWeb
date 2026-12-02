@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.beaware.conferencecaptioning",
+    "sha256_cert_fingerprints": [
+      "F0:0D:97:B6:3D:A7:93:50:BF:91:84:1F:DE:CF:51:47:B4:C3:62:44:74:C3:66:F5:22:0A:F2:8A:AF:A7:B4:32"
+    ]
+  }
+}]

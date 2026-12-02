@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Business card, Saamer Mansoor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* Each .page is 3.75 x 2.25 in = 3.5 x 2 in trim + 0.125 in bleed. Safe zone = 0.25 in from the page edge. 1 pt = 1/72 in.
+   EDIT HERE: placeholders saamer@conferencecaptioning.com and 214-683-9508 are in the back page below. */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#051826;--navy2:#193C5D;--cyan:#38bdf8;--slate:#dbe5f0}
+html,body{background:#333}
+body{font-family:Inter,"Helvetica Neue",Arial,sans-serif;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{position:relative;width:3.75in;height:2.25in;overflow:hidden;background:linear-gradient(120deg,var(--navy) 0%,#0b2842 60%,var(--navy2) 100%)}
+.safe{position:absolute;left:.25in;right:.25in;top:.25in;bottom:.25in}
+/* front */
+.logo{position:absolute;left:0;top:0;height:.45in}
+.h{position:absolute;left:0;top:.56in;width:3.25in;font-size:13.5pt;font-weight:900;line-height:1}
+.h span{display:table;background:rgba(0,0,0,.8);color:#fff;padding:.045in .08in;border-radius:.06in;margin-bottom:.04in}
+.h em{font-style:normal;background:var(--cyan);color:var(--navy);padding:0 .05in;margin:0 -.02in;border-radius:.04in}
+.l{position:absolute;left:0;bottom:0;width:3.1in;font-size:9pt;font-weight:600;line-height:1.3;color:var(--slate)}
+/* back */
+.back{background:var(--navy)}
+.nm{position:absolute;left:0;top:0;font-size:12pt;font-weight:900;line-height:1.1;background:rgba(0,0,0,.8);padding:.03in .08in;border-radius:.06in}
+.ti{position:absolute;left:0;top:.28in;font-size:9pt;font-weight:700;color:var(--cyan)}
+.ct{position:absolute;left:0;top:.5in;font-size:9pt;font-weight:500;letter-spacing:-.15pt;line-height:1.45;color:#fff;white-space:nowrap}
+.ct b{color:var(--cyan);font-weight:800}
+.pr{position:absolute;left:0;right:0;bottom:0;padding-top:.06in;border-top:1px solid rgba(56,189,248,.5);font-size:8pt;font-weight:600;line-height:1.3;color:var(--slate)}
+.pr b{color:#fff}
+.qr{position:absolute;right:0;top:0;text-align:right;white-space:nowrap}
+.qr .t{width:1.02in;height:1.02in;margin:0 0 0 auto;background:#fff;border-radius:.12in;padding:.06in;position:relative}
+.qr .t:after{content:"";position:absolute;right:.2in;bottom:-.07in;border:.07in solid transparent;border-top-color:#fff;border-bottom:0;border-right-width:.02in}
+.qr img{width:.9in;height:.9in;display:block}
+.qr .a{margin-top:.08in;font-size:8.5pt;font-weight:900;line-height:1.1}
+.qr .u{line-height:1.1;font-size:8pt;font-weight:600;color:var(--cyan);white-space:nowrap}
+/* preview only */
+.guides{position:absolute;inset:0;pointer-events:none;display:none}
+body.g .guides{display:block}
+.guides .trim{position:absolute;inset:.125in;border:1px dashed #ff4d4d}
+.guides .sf{position:absolute;inset:.25in;border:1px dashed #ffd400}
+#ui{background:#111;color:#eee;font:600 14px Inter,Arial,sans-serif;padding:10px 14px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+#ui button{font:inherit;padding:6px 12px;border-radius:8px;border:1px solid #666;background:#222;color:#fff;cursor:pointer}
+#wrap{display:flex;gap:.3in;flex-wrap:wrap;padding:.3in;zoom:2.2}
+body.printonly #ui{display:none}
+body.printonly #wrap{display:block;padding:0;zoom:1}
+@page{size:3.75in 2.25in;margin:0}
+@media print{#ui{display:none}html,body{background:none}#wrap{display:block;padding:0;zoom:1}.page{break-after:page}.guides{display:none!important}}
+</style></head><body>
+<div id="ui"><button onclick="document.body.classList.toggle('g')">Show / hide guides (G)</button><span>Red dashed = trim (3.5 × 2 in), yellow dashed = safe margin. Guides are preview only. Add <code>?print</code> for the clean export layout.</span></div>
+<div id="wrap">
+
+<div class="page front" id="front"><div class="safe">
+ <img class="logo" src="https://conferencecaptioning.com/images/logo-white.svg" alt="ConferenceCaptioning">
+ <div class="h" aria-label="Everyone in the room understands, in their language."><span>Everyone in the room</span><span><em>understands,</em> in their language.</span></div>
+ <div class="l">Live captions and translation in 50+ languages. No venue Wi-Fi needed.</div>
+</div><div class="guides"><div class="trim"></div><div class="sf"></div></div></div>
+
+<div class="page back" id="back"><div class="safe">
+ <div class="nm">Saamer Mansoor</div>
+ <div class="ti">Founder</div>
+ <div class="ct">saamer@conferencecaptioning.com<br>214-683-9508<br>conferencecaptioning.com</div>
+ <div class="pr"><b>Consultants and planners:</b> earn referral revenue at conferencecaptioning.com/partner</div>
+ <div class="qr"><div class="t"><img src="qr-demo.svg" alt="QR code to conferencecaptioning.com/demo"></div><div class="a">Scan to book a demo</div><div class="u">conferencecaptioning.com/demo</div></div>
+</div><div class="guides"><div class="trim"></div><div class="sf"></div></div></div>
+
+</div>
+<script>
+const q=new URLSearchParams(location.search);if(q.has('print'))document.body.classList.add('printonly');
+addEventListener('keydown',e=>{if(e.key==='g')document.body.classList.toggle('g')});
+</script></body></html>

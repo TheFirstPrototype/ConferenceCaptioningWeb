@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>ConferenceCaptioning</title>
+<!-- Short link printed on booth banners as a QR code. Change DEST (and the utm_campaign) per event, so the printed QR never needs to change. -->
+<script>
+var DEST="https://conferencecaptioning.com/?utm_source=booth&utm_medium=qr&utm_campaign=booth-demo#contact";
+// If the link already carries utm_ tags (business card, email, etc.), keep them instead of the booth defaults.
+if(/[?&]utm_source=/.test(location.search))DEST="https://conferencecaptioning.com/"+location.search+"#contact";
+location.replace(DEST);
+</script>
+<meta http-equiv="refresh" content="1;url=https://conferencecaptioning.com/?utm_source=booth&utm_medium=qr&utm_campaign=booth-demo#contact">
+</head><body><p>Redirecting to <a href="https://conferencecaptioning.com/?utm_source=booth&utm_medium=qr&utm_campaign=booth-demo#contact">conferencecaptioning.com</a>…</p></body></html>

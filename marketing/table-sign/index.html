@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Headset table sign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* Letter portrait 8.5 x 11 in for an acrylic sign holder. Two identical pages so it prints double-sided.
+   To reuse for another language, edit the text in the TEXT block of the <script> at the bottom (or use ?lang=French&native=Traduction%20en%20direct...). */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#051826;--cyan:#38bdf8;--blue:#0b5c8f;--ink:#0a1f33}
+html,body{background:#555}
+body{font-family:Inter,"Helvetica Neue",Arial,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{position:relative;width:8.5in;height:11in;background:#fff;margin:0 auto .3in;overflow:hidden}
+.top{position:absolute;left:0;right:0;top:0;height:2.6in;background:linear-gradient(rgba(5,24,38,.88),rgba(5,24,38,.88)),url(../brochure/bg.jpg) center/cover,var(--navy);padding:.5in .6in 0;color:#fff}
+.logo{height:.75in;display:block}
+.live{margin-top:.3in;display:inline-block;background:#e11d48;color:#fff;font-weight:900;font-size:22pt;letter-spacing:2pt;padding:.06in .2in;border-radius:.08in}
+.live:before{content:"";display:inline-block;width:.16in;height:.16in;border-radius:50%;background:#fff;margin-right:.12in;vertical-align:.02in}
+.main{position:absolute;left:.6in;right:.6in;top:2.9in}
+.h{font-size:64pt;font-weight:900;line-height:1.0;letter-spacing:-.5pt}
+.h em{font-style:normal;display:inline-block;background:var(--navy);color:#fff;padding:0 .14in;border-radius:.1in;margin:.06in 0}
+.h em b{color:var(--cyan)}
+.native{margin-top:.25in;font-size:30pt;font-weight:800;color:var(--blue);line-height:1.15}
+.steps{margin-top:.35in;display:grid;grid-template-columns:repeat(3,1fr);gap:.2in}
+.st{border:3px solid var(--navy);border-radius:.16in;padding:.16in .16in .18in;text-align:center}
+.st svg{width:.7in;height:.7in;stroke:var(--navy);fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.st b{display:block;font-size:18pt;font-weight:900;line-height:1.1;margin-top:.04in}
+.st i{display:block;font-style:normal;font-size:14pt;font-weight:600;color:var(--blue);margin-top:.04in}
+.foot{position:absolute;left:.6in;right:.6in;bottom:.5in;display:flex;align-items:center;gap:.25in;border-top:2px solid #cbd5e1;padding-top:.22in}
+.foot img{width:1.05in;height:1.05in;flex:none}
+.foot b{display:block;font-size:16pt;font-weight:900}
+.foot span{display:block;font-size:13pt;font-weight:700;color:var(--blue);margin-top:.03in}
+.foot p{font-size:12pt;font-weight:600;margin-top:.04in}
+#ui{position:sticky;top:0;z-index:9;background:#111;color:#eee;font:600 14px Inter,Arial,sans-serif;padding:10px 14px}
+body.printonly{background:#fff}body.printonly #ui{display:none}body.printonly .page{margin:0}
+@page{size:8.5in 11in;margin:0}
+@media print{#ui{display:none}html,body{background:#fff}.page{margin:0;break-after:page}}
+</style></head><body>
+<div id="ui">Two identical pages for double-sided printing. Change the language with <code>?lang=French&amp;native=Traduction%20en%20direct%20en%20français</code>. Add <code>&amp;print</code> for the export layout.</div>
+<template id="tpl">
+<div class="page">
+ <div class="top"><img class="logo" src="https://conferencecaptioning.com/images/logo-white.svg" alt="ConferenceCaptioning"><br><span class="live">LIVE</span></div>
+ <div class="main">
+  <div class="h">Live <em><b class="lang">Spanish</b></em><br>Translation<br>Headsets</div>
+  <div class="native">Traducción en vivo al español</div>
+  <div class="steps">
+   <div class="st"><svg viewBox="0 0 48 48"><path d="M10 28v-4a14 14 0 0 1 28 0v4"/><rect x="6" y="26" width="8" height="12" rx="3"/><rect x="34" y="26" width="8" height="12" rx="3"/></svg><b>1. Take a headset</b><i class="s1">Tome uno</i></div>
+   <div class="st"><svg viewBox="0 0 48 48"><path d="M8 20v8h8l10 8V12l-10 8z"/><path d="M32 18a8 8 0 0 1 0 12M36 13a14 14 0 0 1 0 22"/></svg><b>2. Listen during the talk</b><i class="s2">Escuche la charla</i></div>
+   <div class="st"><svg viewBox="0 0 48 48"><path d="M14 22l10 10 10-10M24 32V8"/><path d="M8 34v6h32v-6"/></svg><b>3. Return it here</b><i class="s3">Devuélvalo aquí</i></div>
+  </div>
+ </div>
+ <div class="foot"><img src="qr-demo.svg" alt="QR code to conferencecaptioning.com/demo"><div><b>Want this at your event?</b><span>conferencecaptioning.com/demo</span><p>Live captions and translation in 50+ languages. The AI needs no internet.</p></div></div>
+</div>
+</template>
+<div id="pages"></div>
+<script>
+const q=new URLSearchParams(location.search);if(q.has('print'))document.body.classList.add('printonly');
+const t=document.getElementById('tpl');const P=document.getElementById('pages');
+for(let i=0;i<2;i++){const n=t.content.cloneNode(true);
+ if(q.get('lang'))n.querySelector('.lang').textContent=q.get('lang');
+ if(q.get('native'))n.querySelector('.native').textContent=q.get('native');
+ for(const k of ['s1','s2','s3'])if(q.has(k))n.querySelector('.'+k).textContent=q.get(k);
+ if(q.get('lang')&&!q.get('native'))n.querySelector('.native').remove();
+ P.appendChild(n);}
+</script></body></html>

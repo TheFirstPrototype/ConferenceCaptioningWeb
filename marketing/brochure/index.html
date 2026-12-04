@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ConferenceCaptioning tri-fold brochure</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* Page 11 x 8.5 in. Staples prints a 0.25 in white border: content area is 10.5 x 8 in, three panels of 3.5 in.
+   Page 1 (outside), left to right: inside flap | back cover | front cover. Page 2 (inside): three panels read left to right. */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#051826;--navy2:#193C5D;--cyan:#38bdf8;--blue:#0b5c8f;--ink:#0a1f33;--mute:#33475b;--tint:#eaf4fb}
+html,body{background:#555}
+body{font-family:Inter,"Helvetica Neue",Arial,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{position:relative;width:11in;height:8.5in;background:#fff;overflow:hidden;margin:0 auto .3in}
+.area{position:absolute;left:.25in;top:.25in;width:10.5in;height:8in;display:flex}
+.panel{position:relative;width:3.4167in;height:8in;padding:.15in .3in}
+.panel.mid{width:3.6667in}
+p,li{font-size:12pt;line-height:1.42}
+h2{font-size:20pt;font-weight:900;line-height:1.1;letter-spacing:0}
+h3{font-size:13pt;font-weight:800;line-height:1.2}
+.cd{background:var(--navy) url(bg.jpg) center/cover;color:#fff;border-radius:.16in}
+.navy{position:absolute;left:3.4167in;top:0;width:7.0833in;height:8in;border-radius:0 .16in .16in 0;background:linear-gradient(rgba(5,24,38,.9),rgba(5,24,38,.84)),url(bg.jpg) center/cover,var(--navy)}
+.ov{position:absolute;inset:0;color:#fff;padding:.25in .3in .22in}
+.cap{display:table;background:rgba(0,0,0,.82);color:#fff;font-weight:900;padding:.05in .1in;border-radius:.07in;margin-bottom:.06in;line-height:1.05}
+.cap em{font-style:normal;background:var(--cyan);color:var(--navy);padding:0 .06in;margin:0 -.03in;border-radius:.05in}
+/* front */
+.front .logo{width:2.75in;display:block;margin-top:.05in}
+.front .h{margin-top:.9in;font-size:17.5pt}
+.front .tag{margin-top:.45in;font-size:14pt;font-weight:600;line-height:1.35;color:#fff}
+.front .fcta{position:absolute;left:.3in;right:.3in;bottom:2.25in;background:var(--cyan);color:var(--navy);font-size:15pt;font-weight:900;text-align:center;padding:.14in .1in;border-radius:.1in}
+.front .tr{position:absolute;left:.3in;right:.3in;bottom:.25in;border-top:1px solid rgba(56,189,248,.6);padding-top:.12in}
+.front .tr b{display:block;font-size:10.5pt;font-weight:800;letter-spacing:.4pt;text-transform:uppercase;color:var(--cyan);margin-bottom:.12in}
+.front .lg{display:grid;grid-template-columns:1fr 1fr;gap:.14in .2in;align-items:center}
+.front .lg img{display:block;height:.62in;max-width:1.4in;object-fit:contain;object-position:left}
+.front .lg img.o{height:.5in}
+/* back */
+.back h2{font-size:17pt}
+.back .qrb{display:flex;gap:.15in;align-items:center;margin-top:.14in}
+.back .q1{display:block;text-align:center;margin-top:.16in}
+.back .q1 .t{display:inline-block}
+.back .q1 .qlab{font-size:15pt;margin-top:.12in}
+.back .ptx{margin-top:.3in;border-top:1px solid rgba(56,189,248,.6);padding-top:.15in;font-size:11pt;line-height:1.4}
+.back .ptx b{color:var(--cyan)}
+.back .q1 .url{font-size:12pt;white-space:nowrap}
+.back .pt .url{white-space:nowrap;font-size:10.5pt;margin-top:.08in;letter-spacing:-.1pt}
+.back .t{background:#fff;border-radius:.1in;padding:.09in;flex:none}
+.back .t img{display:block;width:1.2in;height:1.2in}
+.back .q1 .t img{width:1.75in;height:1.75in}
+.back .qlab{font-size:11.5pt;font-weight:900;line-height:1.2}
+.back .url{display:block;font-size:10.5pt;font-weight:800;color:var(--cyan);margin-top:.05in;overflow-wrap:anywhere}
+.back .pt{margin-top:.16in;border:2px solid var(--cyan);border-radius:.12in;padding:.12in .14in}
+.back .pt h3{font-size:12pt;color:#fff}
+.back .pt p{font-size:10.5pt;color:#fff;margin-top:.04in}
+.back .who{position:absolute;left:.3in;right:.3in;bottom:.22in}
+.back .who b{font-size:13pt;font-weight:900;display:block}
+.back .who p{font-size:10.5pt;color:#fff;line-height:1.5}
+.back .acc{margin-top:.12in;padding-top:.1in;border-top:1px solid rgba(56,189,248,.6);font-size:10.5pt;line-height:1.35}
+.back .acc b{display:inline;font-size:10.5pt;color:var(--cyan)}
+/* flap */
+.flap h2,.in h2{color:var(--ink)}
+.kick{font-size:10.5pt;font-weight:800;letter-spacing:.5pt;text-transform:uppercase;color:var(--blue);margin-bottom:.06in}
+.pts{list-style:none;margin-top:.16in}
+.pts li{display:flex;gap:.12in;margin-bottom:.2in}
+.pts .n{flex:none;width:.34in;height:.34in;border-radius:50%;background:var(--navy);color:#fff;font-weight:900;font-size:11pt;display:flex;align-items:center;justify-content:center}
+.pts b{display:block;font-size:12.5pt;font-weight:800}
+.faq{margin-top:.2in;background:var(--tint);border-radius:.12in;padding:.14in .16in}
+.faq h3{margin-bottom:.06in}
+.faq p{margin-bottom:.14in;font-size:11.5pt}
+.faq p b{display:block;color:var(--navy)}
+/* inside */
+.hd{background:var(--navy) url(bg.jpg) center/cover;color:#fff;padding:.25in .3in .18in;margin:0 -.3in .2in;position:relative;overflow:hidden}
+.in .panel:first-child .hd{border-radius:.16in 0 0 0}
+.in .panel:last-child .hd{border-radius:0 .16in 0 0}
+.in .panel{padding-top:0}
+.hd:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(5,24,38,.9),rgba(5,24,38,.84))}
+.hd *{position:relative}
+.hd .kick{color:var(--cyan)}
+.hd h2{color:#fff;font-size:22pt}
+.hd{height:1.7in;flex:none}
+.in{}
+.in .panel{display:flex;flex-direction:column}
+.in p{margin-bottom:.2in}
+.in .cta{margin-top:auto;margin-bottom:.1in}
+.ph{margin-top:auto;margin-bottom:.05in}
+.ph img{display:block;width:100%;height:1.5in;object-fit:cover;border-radius:.1in}
+.ph figcaption{font-size:11pt;line-height:1.3;margin-top:.08in}
+.langs{display:flex;gap:.06in;margin-top:.08in}
+.langs span{background:var(--navy);color:#fff;font-size:10.5pt;font-weight:800;padding:.04in .09in;border-radius:.2in;white-space:nowrap}
+.in .goal{margin-top:.1in;border-left:4px solid var(--blue);padding-left:.14in}
+.step{display:flex;gap:.14in;margin-bottom:.12in;align-items:flex-start}
+.step .ic{flex:none;width:.62in;height:.62in;border-radius:.12in;background:var(--navy);display:flex;align-items:center;justify-content:center}
+.step svg{width:.4in;height:.4in;stroke:var(--cyan);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.step b{display:block;font-size:12.5pt;font-weight:800;margin-bottom:.03in}
+.step p{margin:0}
+.step .no{font-size:10.5pt;font-weight:900;color:var(--blue);letter-spacing:.4pt;text-transform:uppercase}
+.uc{list-style:none;margin:.04in 0 .18in}
+.uc li{display:flex;gap:.12in;align-items:flex-start;margin-bottom:.22in}
+.uc li:before{content:"";flex:none;width:.14in;height:.14in;margin-top:.06in;background:var(--navy);border-radius:50%;box-shadow:0 0 0 3px var(--cyan)}
+.uc b{font-weight:800}
+.np{background:var(--navy);color:#fff;border-radius:.12in;padding:.16in .18in;border:3px solid var(--cyan)}
+.np h3{color:#fff;margin-bottom:.05in}
+.np p{color:#fff;margin:0}
+/* preview only */
+.guides{position:absolute;inset:0;pointer-events:none;display:none}
+body.g .guides{display:block}
+.guides .bd{position:absolute;left:.25in;top:.25in;width:10.5in;height:8in;border:2px dashed #ff4d4d}
+.guides .fold{position:absolute;top:0;bottom:0;width:0;border-left:2px dashed #7a3cff}
+.guides .nofold{position:absolute;top:.25in;bottom:.25in;width:.6in;background:rgba(255,160,0,.22)}
+.guides .sf{position:absolute;left:.375in;top:.375in;width:10.25in;height:7.75in;border:2px dashed #ffd400}
+#ui{position:sticky;top:0;z-index:9;background:#111;color:#eee;font:600 14px Inter,Arial,sans-serif;padding:10px 14px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+#ui button{font:inherit;padding:6px 12px;border-radius:8px;border:1px solid #666;background:#222;color:#fff;cursor:pointer}
+body.printonly{background:#fff}body.printonly #ui{display:none}body.printonly .page{margin:0}
+@page{size:11in 8.5in;margin:0}
+@media print{#ui,.guides{display:none!important}html,body{background:#fff}.page{margin:0;break-after:page}}
+</style></head><body>
+<div id="ui"><button onclick="document.body.classList.toggle('g')">Show / hide guides (G)</button><span>Red = 0.25 in white border (nothing prints outside it), yellow = 0.125 in text safe margin, purple = folds at 3.667 and 7.333 in (equal thirds), orange = 0.3 in no-text zone each side of a fold. Preview only. Add <code>?print</code> for the export layout.</span></div>
+
+<!-- PAGE 1: OUTSIDE. Left to right: inside flap | back cover | front cover -->
+<div class="page" id="outside">
+<div class="area">
+ <div class="navy"></div>
+
+ <div class="panel flap">
+  <div class="kick">Built for the way you run events</div>
+  <h2>Four reasons it just works.</h2>
+  <ul class="pts">
+   <li><span class="n">1</span><div><b>No venue internet needed</b><p>The AI runs on a device in the room. There is no event internet line to buy.</p></div></li>
+   <li><span class="n">2</span><div><b>Predictable pricing</b><p>Unlimited events and non-profit discounts. See the website for details.</p></div></li>
+   <li><span class="n">3</span><div><b>Works with your setup</b><p>Use your screens, headsets and AV team.</p></div></li>
+   <li><span class="n">4</span><div><b>Private, with a backup</b><p>Audio stays in the room. A backup device takes over if one fails.</p></div></li>
+  </ul>
+  <div class="faq"><h3>Common questions</h3>
+   <p><b>Does this replace sign language interpreters?</b>While it satisfies ADA requirements, one language can't replace another.</p>
+  </div>
+ </div>
+
+ <div class="panel mid back"><div class="ov">
+  <h2>Let’s brainstorm your next event.</h2></br>
+  <div class="q1 qrb"><div class="t"><img src="qr-demo.svg" alt="QR code to conferencecaptioning.com/demo"></div><div class="qlab">Scan to book a demo</div><span class="url">conferencecaptioning.com/demo</span></div>
+</br>
+</br>
+</br>
+<p class="ptx"><b>Consultants and planners:</b> </br>Earn referral revenue at conferencecaptioning.com/partner</p>
+  <div class="who"><b>Saamer Mansoor</b><p>Founder<br>saamer@conferencecaptioning.com<br>214-683-9508<br>conferencecaptioning.com</p></div>
+ </div></div>
+
+ <div class="panel front"><div class="ov">
+  <img class="logo" src="https://conferencecaptioning.com/images/logo-white.svg" alt="ConferenceCaptioning">
+  <div class="h" aria-label="Everyone in the room understands, in their language."><span class="cap">Everyone in the room</span><span class="cap"><em>understands,</em></span><span class="cap">in their language.</span></div>
+  <div class="tag">Live captions and translation in 50+ languages. No venue Wi-Fi needed.</div>
+  <div class="fcta">Ask us for a demo</div>
+  <div class="tr"><b>Trusted by</b><div class="lg"><img src="logos/sundance.png" alt="Sundance Film Festival"><img class="o" src="logos/omni.png" alt="Omni Hotels &amp; Resorts"><img src="logos/ymca.png" alt="YMCA"><img src="logos/msu.png" alt="Michigan State University"></div></div>
+ </div></div>
+
+</div>
+<div class="guides"><div class="bd"></div><div class="sf"></div><div class="fold" style="left:3.6667in"></div><div class="fold" style="left:7.3333in"></div><div class="nofold" style="left:3.3667in"></div><div class="nofold" style="left:7.0333in"></div></div>
+</div>
+
+<!-- PAGE 2: INSIDE. Three panels read as one spread -->
+<div class="page" id="inside">
+<div class="area in">
+
+ <div class="panel">
+  <div class="hd"><div class="kick">The problem and the promise</div><h2>Access for everyone in the room.</h2></div>
+  <p>At many events, someone cannot hear the speaker, or does not speak the language. They are invited, but not included.</p>
+  <p>ConferenceCaptioning shows live captions on screens and translated captions on phones. It can also play translated audio on headsets.</p>
+  <p class="goal"><b>Supports your ADA and Section 508 access goals.</b> It helps make your event easier for more people to follow.</p>
+  <figure class="ph"><img src="bali.jpg" alt="A speaker on stage in Bali with large screens on each side showing his words in four languages">
+   <figcaption><b>Live in Bali:</b> one speaker, four screens, four languages.</figcaption>
+   <div class="langs"><span>Chinese</span><span>Bahasa</span><span>Thai</span><span>English</span></div></figure>
+ </div>
+
+ <div class="panel mid">
+  <div class="hd"><div class="kick">How it works</div><h2>Four simple steps.</h2></div>
+  <div class="step"><div class="ic"><svg viewBox="0 0 48 48"><rect x="8" y="8" width="32" height="24" rx="3"/><path d="M16 40h16M24 32v8"/><path d="M18 20h12M18 14h8"/></svg></div><div><span class="no">Step 1</span><b>A device listens</b><p>A device in the room hears your sound system.</p></div></div>
+  <div class="step"><div class="ic"><svg viewBox="0 0 48 48"><rect x="10" y="8" width="28" height="32" rx="3"/><path d="M16 18h16M16 25h16M16 32h9"/></svg></div><div><span class="no">Step 2</span><b>Words appear</b><p>Captions and translations are made on that device.</p></div></div>
+  <div class="step"><div class="ic"><svg viewBox="0 0 48 48"><rect x="8" y="8" width="13" height="13" rx="1"/><rect x="27" y="8" width="13" height="13" rx="1"/><rect x="8" y="27" width="13" height="13" rx="1"/><path d="M27 27h5v5h-5zM36 27h4M27 36h4M36 33v7"/></svg></div><div><span class="no">Step 3</span><b>Show the QR code</b><p>Put it on your screens, badges or table cards.</p></div></div>
+  <div class="step"><div class="ic"><svg viewBox="0 0 48 48"><rect x="14" y="5" width="20" height="38" rx="4"/><path d="M21 37h6"/><path d="M19 15h10M19 21h10M19 27h6"/></svg></div><div><span class="no">Step 4</span><b>Attendees scan and choose</b><p>No app. They read on a phone or listen on a headset.</p></div></div>
+  <p style="margin-top:.02in">Works with your screens, headsets and AV, and alongside CART and interpreters. Audio stays in the room, with a backup device ready.</p>
+ </div>
+
+ <div class="panel">
+  <div class="hd"><div class="kick">Who it’s for</div><h2>Any room that needs to be understood.</h2></div>
+  <ul class="uc">
+   <li><div><b>Conferences and summits</b><br>Reach attendees from many countries.</div></li>
+   <li><div><b>Association meetings</b><br>Include members who are deaf or hard of hearing.</div></li>
+   <li><div><b>Government and school boards</b><br>Open meetings to the whole community.</div></li>
+   <li><div><b>Houses of worship</b><br>Welcome every family in their language.</div></li>
+  </ul>
+  <div class="np cta"><h3>Non-profit discounts</h3><p>We offer discounts to non-profits. Ask us, or see the website.</p></div>
+ </div>
+
+</div>
+<div class="guides"><div class="bd"></div><div class="sf"></div><div class="fold" style="left:3.6667in"></div><div class="fold" style="left:7.3333in"></div><div class="nofold" style="left:3.3667in"></div><div class="nofold" style="left:7.0333in"></div></div>
+</div>
+<script>
+const q=new URLSearchParams(location.search);if(q.has('print'))document.body.classList.add('printonly');
+addEventListener('keydown',e=>{if(e.key==='g')document.body.classList.toggle('g')});
+</script></body></html>

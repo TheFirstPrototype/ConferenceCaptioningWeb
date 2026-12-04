@@ -3,6 +3,8 @@
 <!-- Short link printed on booth banners as a QR code. Change DEST (and the utm_campaign) per event, so the printed QR never needs to change. -->
 <script>
 var DEST="https://conferencecaptioning.com/partners/?utm_source=booth&utm_medium=qr&utm_campaign=booth-partner";
+// Keep utm_ tags on incoming links (brochure, card, email) instead of the booth defaults.
+if(/[?&]utm_source=/.test(location.search))DEST="https://conferencecaptioning.com/partners/"+location.search;
 location.replace(DEST);
 </script>
 <meta http-equiv="refresh" content="1;url=https://conferencecaptioning.com/partners/?utm_source=booth&utm_medium=qr&utm_campaign=booth-partner">

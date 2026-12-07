@@ -53,6 +53,7 @@ Built by the team behind the award-winning BeAware Deaf Assistant app. Founder: 
 - [Chrome extension with on-device AI](https://conferencecaptioning.com/blog/conference-captioning-chrome-extension-on-device-ai/)
 - [Set a static local IP on a Mac for AV networks](https://conferencecaptioning.com/blog/how-to-set-a-static-local-ip-address-on-mac-av/)
 - [Close live captions to the public during an executive session](https://conferencecaptioning.com/blog/close-live-captions-to-public-executive-session/): With "Require authentication" checked, the regular event link shows a notice and the secure QR code keeps showing captions. It is a shared code, not a personal login; saving the transcript is a separate checkbox.
+- [Offline Spanish translation headsets at the Accessible Events Show USA](https://conferencecaptioning.com/blog/offline-spanish-translation-headsets-accessible-events-show-usa/): Field report from Dec 4, 2026: live English-to-Spanish translated audio on wireless headsets from a Mac with no reliance on the internet, the setup, the headset scramble and the lessons.
 - [Ask your AI assistant about your event: minutes, action items and answers](https://conferencecaptioning.com/blog/ask-your-ai-assistant-about-your-event-mcp-server/)
 
 ## For AI agents and developers

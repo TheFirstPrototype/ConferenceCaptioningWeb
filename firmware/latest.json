@@ -1,9 +1,9 @@
 {
-  "version": "0.5.4",
-  "size": 1264000,
-  "sha256": "737d947d0abe1232575641babff4c1464fe972af405f29b6c6d531c4db812994",
-  "signature": "MEYCIQDb6D7IwokAaaPl5ZLE/o7r7qMcUsmNIqfKqqIpGs/gUwIhAPHc1aBY9NYhvWN80udV7ABkujxVInqtFKi36AqhVlp3",
-  "url": "https://conferencecaptioning.com/firmware/0.5.4/firmware.bin",
-  "notes": "New wiring: BCK on GPIO 25, data on GPIO 26, LRCK on GPIO 27. Move all three wires when updating, or there is no sound.",
-  "released": "2026-11-30"
+  "version": "0.5.5",
+  "size": 1264240,
+  "sha256": "8efc61d9edd5a84cc5e65dfcee5967f2e255d23b86794876dcece10002cf8a45",
+  "signature": "MEYCIQCif42DoxBabgaeZ6oJFiqClEmFajaQwyME0e9HYRRC8QIhAJbSNHo4bcMGAZKlvDx+pfHygqVejaxOemRrSLRG0VJS",
+  "url": "https://conferencecaptioning.com/firmware/0.5.5/firmware.bin",
+  "notes": "More Wi-Fi buffer (1.2 s) against crackling, and audio diagnostics in the log.",
+  "released": "2026-12-07"
 }

@@ -184,7 +184,7 @@
     html.pm .slide img[src*="logo-white"], html.pm .slide .logo-chip img { filter:invert(1) grayscale(1) !important; }
     html.pm .slide .logo-chip { background:#f2f2f2 !important; }
     html.pm .slide .xout { background-image: linear-gradient(#111,#111) !important; background-size: 100% 3px !important; }
-    html.pm .slide .fan::before, html.pm .slide .fan > .out::before { background: #111 !important; }
+    html.pm .slide .fan > .out::before { border-left-color: #111 !important; background-image: linear-gradient(#111, #111) !important; }
     html.pm .slide .fan > .out::after { border-left-color: #111 !important; }
     html.pm .slide .lang-chip { background:#fff !important; border:1px solid #111 !important; }
     html.pm .slide iframe { visibility:hidden; }
@@ -203,9 +203,11 @@
     html.pm .slide[data-slide="7"] .fix7 { opacity: 1 !important; animation: none !important; }
     @media (prefers-reduced-motion: reduce) { .slide.active[data-slide="7"] .fix7 { animation: none; opacity: 1; } }
     .fan { position: relative; padding-left: 28px; display: flex; flex-direction: column; gap: 8px; }
-    .fan::before { content: ""; position: absolute; left: 0; top: 22px; bottom: 22px; width: 2px; background: #22d3ee; }
     .fan > .out { position: relative; }
-    .fan > .out::before { content: ""; position: absolute; left: -28px; top: 50%; width: 28px; height: 2px; background: #22d3ee; }
+    /* the vertical bar is drawn per item, from the first arrow's center to the last arrow's center, so it stays right whatever each box's height */
+    .fan > .out::before { content: ""; position: absolute; left: -28px; top: -4px; bottom: -4px; width: 28px; border-left: 2px solid #22d3ee; background: linear-gradient(#22d3ee, #22d3ee) 0 50% / 100% 2px no-repeat; }
+    .fan > .out:first-child::before { top: 50%; background-position: 0 0; }
+    .fan > .out:last-child::before { bottom: 50%; background-position: 0 100%; }
     .fan > .out::after { content: ""; position: absolute; left: -9px; top: 50%; transform: translateY(-50%); border-left: 9px solid #22d3ee; border-top: 6px solid transparent; border-bottom: 6px solid transparent; }
     /* ADA: keep every light-on-dark text at 4.5:1 or better */
     .text-white\/40, .text-white\/50, .text-white\/60, .text-white\/70, .text-white\/75, .text-white\/80, .text-white\/85 { color: rgba(255,255,255,.9) !important; }
@@ -240,7 +242,7 @@
       .slide .grid-cols-12 > * { grid-column: 1 / -1 !important; }
       .slide .grid-cols-12 > .col-span-1.relative { display: none; }
       .slide .grid-cols-12 > .col-span-1 { transform: rotate(90deg); height: 2rem; }
-      .fan { padding-left: 0; } .fan::before, .fan > .out::before, .fan > .out::after { display: none; }
+      .fan { padding-left: 0; } .fan > .out::before, .fan > .out::after { display: none; }
       .slide .glass-panel.overflow-hidden { overflow-x: auto !important; }
       .slide table.text-xl { font-size: .8rem; }
       .slide table th { font-size: .6rem; letter-spacing: 0; }
@@ -456,6 +458,7 @@
           <div class="out glass-card rounded-xl px-3 py-2 text-white font-semibold text-xl">📱 Phone: English</div>
           <div class="out glass-card rounded-xl px-3 py-2 text-white font-semibold text-xl">📱 Phone: Español</div>
           <div class="out glass-card rounded-xl px-3 py-2 text-white font-semibold text-xl">📱 Phone: 中文</div>
+          <div class="out glass-card rounded-xl px-3 py-2 text-white font-semibold text-xl border border-amber-400/60">🎧 Headsets: live translated audio</div>
         </div>
       </div>
       <div class="text-center text-xl text-cyan-300 font-semibold">Runs on a laptop or tablet you already own. <span class="text-emerald-300">Secure: audio stays in the room. No data center.</span></div>
@@ -833,7 +836,7 @@
         <p class="mt-2 text-white/50 text-xs italic">One-to-many: one setup serves every room and every language. Let each strike-through finish before you read the answer. Security point: audio is processed on the device, so there is no data center in the path.</p>` },
       8: { title: "Slide 8: How it works", time: "59 seconds", notes: `
         <p>"Here's how it works. Audio comes from the sound board into one device in the room, a laptop or tablet the organizer already owns. Our software runs on it. It turns speech into captions on the device itself, tuned to your event's terms. Then it translates and sends. No internet. Under one second."</p>
-        <p class="mt-2">"It goes to the venue screens and to every attendee's phone, in the languages chosen for your event. The pipeline is patent pending, and it's our technical moat. If a device fails, failover activates automatically in half a second."</p>
+        <p class="mt-2">"It goes to the venue screens and to every attendee's phone, in the languages chosen for your event, and as live translated audio to listeners' headsets. The pipeline is patent pending, and it's our technical moat. If a device fails, failover activates automatically in half a second."</p>
         <p class="mt-2">"It's secure by design: the audio stays in the room, and there is no data center. There's no special hardware. The device serves the captions on the room's local network, so screens and phones connect to it directly. Captions go on the stage screens, straight from the device or through the video switcher the AV team already uses."</p>
         <p class="mt-2 text-white/50 text-xs italic">If asked about hardware or compatibility: it runs on Apple devices, Mac, iPad and iPhone, using the device's own processing. Do not call it a special chip or proprietary hardware. Confirm the exact supported models before the meeting.</p>` },
       9: { title: "Slide 9: Traction", time: "25 seconds", notes: `

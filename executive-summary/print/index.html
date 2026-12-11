@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ConferenceCaptioning executive summary (print, double-sided)</title>
+<style>
+/* Letter 8.5 x 11 in, portrait, two sides. Print double-sided, flip on the long edge, at 100% with background graphics on.
+   Keep text at least 0.4 in from every edge (most office printers cannot print closer). Smallest type 8 pt. */
+@page{size:8.5in 11in;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#0b2238;--navy2:#193c5d;--cyan:#38bdf8;--blue:#0b5c8f;--ink:#0a1f33;--mute:#40556a;--tint:#eaf4fb;--line:#c9d8e6}
+html,body{background:#555}
+body{font-family:Inter,-apple-system,"Helvetica Neue",Arial,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:9pt;line-height:1.35}
+.page{position:relative;width:8.5in;height:11in;background:#fff;overflow:hidden;margin:0 auto .3in;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto;break-after:auto}
+.in{position:absolute;left:.4in;right:.4in;top:.4in;bottom:.4in}
+.band{background:var(--navy);color:#fff;border-radius:.1in;padding:.2in .25in}
+.band img{height:.34in;display:block}
+.band h1{font-size:21pt;line-height:1.08;font-weight:900;margin-top:.12in;letter-spacing:-.2pt}
+.band h1 em{font-style:normal;color:var(--cyan)}
+.band p{font-size:10pt;color:#dbe7f2;margin-top:.07in;max-width:6.6in}
+.kick{font-size:7.5pt;font-weight:800;letter-spacing:.6pt;text-transform:uppercase;color:var(--blue);margin-bottom:.04in}
+h2{font-size:11.5pt;font-weight:900;line-height:1.15;margin-bottom:.05in}
+.sec{margin-top:.15in}
+.stats{display:grid;grid-template-columns:repeat(6,1fr);gap:.07in;margin-top:.14in}
+.stat{background:var(--tint);border-radius:.07in;padding:.08in .06in;text-align:center}
+.stat b{display:block;font-size:14pt;font-weight:900;color:var(--navy2);line-height:1.1}
+.stat span{font-size:7.5pt;color:var(--mute);line-height:1.2;display:block;margin-top:.02in}
+.cols{display:grid;gap:.18in}.c2{grid-template-columns:1fr 1fr}.c3{grid-template-columns:1fr 1fr 1fr}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:.1in}
+.step{border:1px solid var(--line);border-radius:.07in;padding:.08in .1in}
+.step b{display:block;font-size:9.5pt}.step span{font-size:8.5pt;color:var(--mute)}
+.step i{font-style:normal;display:inline-block;width:.2in;height:.2in;line-height:.2in;text-align:center;border-radius:50%;background:var(--navy2);color:#fff;font-size:8pt;font-weight:800;margin-right:.05in}
+.out{display:flex;gap:.06in;flex-wrap:wrap;margin-top:.07in}
+.chip{background:var(--navy2);color:#fff;font-size:8pt;font-weight:700;padding:.03in .09in;border-radius:.2in}
+.chip.a{background:#fff;color:var(--navy2);border:1px solid var(--navy2)}
+table{border-collapse:collapse;width:100%}
+th,td{font-size:8.5pt;padding:.035in .06in;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--navy);color:#fff;font-size:8pt;font-weight:800}
+td.n,th.n{text-align:right;white-space:nowrap}
+td.us,th.us{background:#e1f3fd;font-weight:700}th.us{background:var(--blue);color:#fff}
+.g{color:#0a7a45;font-weight:800}.r{color:#b3261e;font-weight:800}.y{color:#9a6700;font-weight:800}
+.q{border-left:3px solid var(--cyan);padding:.02in .1in;font-size:8.5pt;font-style:italic;color:var(--ink);margin-top:.06in}
+.q small{display:block;font-style:normal;color:var(--mute);font-size:7.5pt}
+.foot{position:absolute;left:0;right:0;bottom:0;border-top:1px solid var(--line);padding-top:.07in;font-size:8pt;color:var(--mute);display:flex;justify-content:space-between;gap:.2in}
+.foot b{color:var(--ink)}
+.note{font-size:8pt;color:var(--mute);margin-top:.05in;line-height:1.3}
+ul.t{list-style:none}ul.t li{font-size:8.5pt;padding:.02in 0 .02in .13in;position:relative}
+ul.t li:before{content:"";position:absolute;left:0;top:.09in;width:.06in;height:.06in;border-radius:50%;background:var(--cyan)}
+/* market */
+.mk{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:.05in;align-items:stretch}
+.mk .b{background:var(--tint);border-radius:.07in;padding:.08in;text-align:center}
+.mk .b b{display:block;font-size:15pt;font-weight:900;color:var(--navy2)}
+.mk .b span{font-size:8pt;color:var(--mute);line-height:1.25;display:block}
+.mk .b strong{font-size:8.5pt;display:block}
+.mk .p{align-self:center;font-size:14pt;font-weight:900;color:var(--blue)}
+/* timeline */
+.tl{display:grid;grid-template-columns:repeat(6,1fr);gap:.03in;position:relative}
+.tl div{background:var(--tint);padding:.06in .07in;position:relative;font-size:8pt;line-height:1.25;clip-path:polygon(0 0,calc(100% - .09in) 0,100% 50%,calc(100% - .09in) 100%,0 100%,.09in 50%)}
+.tl div:first-child{clip-path:polygon(0 0,calc(100% - .09in) 0,100% 50%,calc(100% - .09in) 100%,0 100%)}
+.tl b{display:block;font-size:8.5pt;color:var(--navy2)}
+.tl div{padding-left:.15in;padding-right:.13in}
+.use{display:grid;grid-template-columns:47fr 20fr 33fr;height:.16in;border-radius:.05in;overflow:hidden;margin:.05in 0 .03in}
+.use i{display:block}.use i:nth-child(1){background:var(--navy2)}.use i:nth-child(2){background:var(--cyan)}.use i:nth-child(3){background:#7aa5c4}
+.leg{display:grid;grid-template-columns:47fr 20fr 33fr;font-size:8pt;line-height:1.25}
+.leg b{display:block}
+.team p{font-size:8.5pt;margin-bottom:.04in}
+@media screen{.page{box-shadow:0 2px 12px rgba(0,0,0,.4)}}
+@media print{html,body{background:#fff}.page{margin:0;box-shadow:none}}
+</style></head><body>
+
+<!-- SIDE 1 -->
+<section class="page"><div class="in">
+ <div class="band">
+  <img src="https://conferencecaptioning.com/images/logo-white.svg" alt="ConferenceCaptioning">
+  <h1>Live captions and translation on <em>a device you already own.</em></h1>
+  <p>Real-time captions in 65+ languages for conferences and live events. The AI runs on one laptop or tablet in the room: no data center, no internet line, and the audio stays in the room.</p>
+ </div>
+
+ <div class="stats">
+  <div class="stat"><b>$36K</b><span>2026 sales, paying customers, no sales team</span></div>
+  <div class="stat"><b>6+</b><span>countries, 20+ cities</span></div>
+  <div class="stat"><b>1M+</b><span>words captioned and translated</span></div>
+  <div class="stat"><b>97.2%</b><span>words correct, published benchmark</span></div>
+  <div class="stat"><b>&lt;1 s</b><span>speech to screen</span></div>
+  <div class="stat"><b>2 in 5</b><span>demos become customers</span></div>
+ </div>
+
+ <div class="sec"><div class="kick">The problem</div>
+  <h2>Live events leave people out, and today&rsquo;s options break in the room.</h2>
+  <div class="cols c2">
+   <p style="font-size:8.5pt">37M US adults have trouble hearing and 68M US residents speak another language at home. Most events skip accessibility and inclusion because of cost.</p>
+   <p style="font-size:8.5pt"><b>Human captioners</b> are costly, booked weeks ahead, one language, no backup. <b>Cloud AI</b> needs a dedicated conference-hall internet line (commonly about $2,500 to $5,000), adds delay and stops when the Wi-Fi does.</p>
+  </div>
+ </div>
+
+ <div class="sec"><div class="kick">How it works</div>
+  <h2>All the AI runs on one device in the room.</h2>
+  <div class="steps">
+   <div class="step"><b><i>1</i>Speech to captions</b><span>Sound-board audio goes into the organizer&rsquo;s laptop or tablet. Our software runs there, with no internet.</span></div>
+   <div class="step"><b><i>2</i>Translate</b><span>Pick from 65+ languages on the device. Under 1 second from speech to screen.</span></div>
+   <div class="step"><b><i>3</i>Send</b><span>To venue screens, to attendees&rsquo; phones by QR code (no app), and as live translated audio to headsets.</span></div>
+  </div>
+  <div class="out"><span class="chip">Venue screens</span><span class="chip">Phones: English</span><span class="chip">Phones: Espa&ntilde;ol</span><span class="chip">Phones: 中文</span><span class="chip a">Headsets: live translated audio</span><span class="chip a">Quick failover: 0.5 s backup device</span><span class="chip a">Patent pending</span></div>
+ </div>
+
+ <div class="sec"><div class="kick">How we compare</div>
+  <table>
+   <tr><th>Feature</th><th class="us">ConferenceCaptioning</th><th>Human captioners</th><th>Cloud AI</th></tr>
+   <tr><td>Works on-site, no internet line</td><td class="us g">Good</td><td class="y">Okay</td><td class="r">Bad</td></tr>
+   <tr><td>65+ languages, picked from your device</td><td class="us g">Good</td><td class="r">Bad</td><td class="g">Good</td></tr>
+   <tr><td>Quick failover</td><td class="us g">Good</td><td class="r">Bad</td><td class="y">Okay</td></tr>
+   <tr><td>Secure: audio stays on the device</td><td class="us g">Good</td><td class="g">Good</td><td class="r">Bad</td></tr>
+   <tr><td>Multi-room conference</td><td class="us g">Good</td><td class="r">Bad</td><td class="y">Okay</td></tr>
+   <tr><td>Low cost</td><td class="us g">Good</td><td class="r">Bad</td><td class="y">Okay</td></tr>
+  </table>
+ </div>
+
+ <div class="sec"><div class="kick">Proof</div>
+  <div class="cols c2">
+   <div><h2 style="font-size:10.5pt">Bali: 10,000+ attendees, one English speaker, six languages.</h2>
+    <p style="font-size:8.5pt">Four languages on the stage screens at once (Mandarin, Bahasa, Thai, English) and six on attendees&rsquo; phones.</p>
+    <p class="note">Our public benchmark (NASA press conference) scored 97.2% words correct; method and scripts are published at conferencecaptioning.com/benchmark.</p></div>
+   <div><div class="q" style="margin-top:0">&ldquo;It seems like a no-brainer for every conference to use this technology.&rdquo;<small>Tom Phillips, Faculty, Apple Developer Academy Detroit</small></div>
+    <div class="q">&ldquo;Easy to use and simple to integrate into our existing setup.&rdquo;<small>Michael Goggins, AV Professional, Michigan State University</small></div></div>
+  </div>
+  <p class="note"><b>Customers include</b> venues and hotels, AV companies, non-profits and associations (such as the Association of Research Libraries), and education, culture and faith organizations.</p>
+ </div>
+
+ <div class="foot"><span><b>ConferenceCaptioning</b> &middot; conferencecaptioning.com</span><span>Side 1 of 2 &middot; Investors: see the reverse</span></div>
+</div></section>
+
+<!-- SIDE 2 -->
+<section class="page"><div class="in">
+ <div class="band" style="padding:.14in .25in">
+  <div class="kick" style="color:var(--cyan);margin:0">For investors &middot; seed round</div>
+  <h1 style="font-size:17pt;margin-top:.03in">$1M funding need to reach <em>$1.5M in sales by 2028.</em></h1>
+ </div>
+
+ <div class="sec" style="margin-top:.2in"><div class="kick">Market &middot; North America &amp; Europe, core: the US</div>
+  <div class="mk">
+   <div class="b"><b>$320M</b><strong>Now</strong><span>Conferences &amp; summits</span></div><div class="p">+</div>
+   <div class="b"><b>$390M</b><strong>Next</strong><span>Universities, government, employers</span></div><div class="p">+</div>
+   <div class="b"><b>$1.5B</b><strong>Then</strong><span>Classrooms, worship, civic meetings</span></div>
+  </div>
+  <p class="note"><b>Total about $2.2B:</b> United States $0.83B, Canada $0.1B, Europe $1.26B. Bottom-up estimates of potential (the US estimate scaled by population to Canada and Europe), not forecasts. We start with Now: low barrier to entry, no long sales cycles. What we can obtain: $1.5M in 2028 sales (0.5% of Now) and $16M in 2030 (2.3% of Now + Next).</p>
+ </div>
+
+ <div class="sec" style="margin-top:.2in"><div class="kick">Business model &middot; rooms bring us in, subscriptions keep us</div>
+  <div class="cols c3">
+   <div class="stat" style="text-align:left;padding:.08in .1in"><b style="font-size:12pt">Free trial</b><span>30 minutes per stream</span></div>
+   <div class="stat" style="text-align:left;padding:.08in .1in"><b style="font-size:12pt">$150 / hr</b><span>Per event, per room, pay by the hour</span></div>
+   <div class="stat" style="text-align:left;padding:.08in .1in"><b style="font-size:12pt">$400 / mo</b><span>Unlimited, per room, annual commitment</span></div>
+  </div>
+  <p class="note">Our software runs on the customer&rsquo;s device, so there is no AI cloud cost: every new room adds revenue without adding infrastructure cost. AV companies bring repeat events with different organizers; about 2 in 5 demos sign.</p>
+ </div>
+
+ <div class="sec" style="margin-top:.2in"><div class="kick">Milestones</div>
+  <div class="tl">
+   <div><b>2025</b>Launch: live events, on-device</div>
+   <div><b>2026</b>First customers: $36K sales, 6+ countries</div>
+   <div><b>Early 2027</b>First funding: $1M for sales hires, an engineer</div>
+   <div><b>2027</b>$400K sales; $500K recurring revenue within 18 months</div>
+   <div><b>2028</b>$1.5M sales; sales team in place</div>
+   <div><b>2029</b>Profitable; raise up to $5M</div>
+  </div>
+ </div>
+
+ <div class="sec" style="margin-top:.2in"><div class="kick">Financial projections ($ thousands)</div>
+  <table>
+   <tr><th></th><th class="n">2026 actual</th><th class="n">2027</th><th class="n">2028</th><th class="n">2029</th><th class="n">2030</th></tr>
+   <tr><td><b>Sales</b></td><td class="n"><b>36</b></td><td class="n"><b>400</b></td><td class="n"><b>1,450</b></td><td class="n"><b>3,200</b></td><td class="n"><b>16,000</b></td></tr>
+   <tr><td>Gross profit (margin)</td><td class="n">6 (17%)</td><td class="n">160 (40%)</td><td class="n">609 (42%)</td><td class="n">1,408 (44%)</td><td class="n">7,360 (46%)</td></tr>
+   <tr><td>Sales &amp; marketing</td><td class="n">14</td><td class="n">329</td><td class="n">447</td><td class="n">588</td><td class="n">3,290</td></tr>
+   <tr><td>Product development</td><td class="n">6</td><td class="n">140</td><td class="n">190</td><td class="n">250</td><td class="n">1,400</td></tr>
+   <tr><td>General &amp; administrative</td><td class="n">10</td><td class="n">231</td><td class="n">313</td><td class="n">412</td><td class="n">2,310</td></tr>
+   <tr><td><b>Net income before tax / EBITDA</b></td><td class="n"><b>(24)</b></td><td class="n"><b>(540)</b></td><td class="n"><b>(341)</b></td><td class="n"><b>158</b></td><td class="n"><b>360</b></td></tr>
+  </table>
+  <p class="note">Projections, not guarantees. Profitable in 2029; we plan to raise up to $5M as we trend toward profitability, to fund a sales team and marketing. Cost of sales is high today because we staff events and support. Losses in 2027 and 2028 total about $881K.</p>
+ </div>
+
+ <div class="sec" style="margin-top:.2in"><div class="kick">Where the $1M goes</div>
+  <div class="use"><i></i><i></i><i></i></div>
+  <div class="leg"><div><b>Sales &amp; marketing $470K &middot; 47%</b>Sales hires, marketing, events</div><div><b>Product $200K &middot; 20%</b>1 engineer</div><div><b>Ops, compliance &amp; finance $330K &middot; 33%</b>Compliance, security, fractional CFO</div></div>
+ </div>
+
+ <div class="cols c2 sec" style="margin-top:.2in">
+  <div><div class="kick">Exit &middot; potential acquisition</div>
+   <p style="font-size:8.5pt"><b>Event software:</b> Cvent ($4.6B, 2023), Eventbrite (about $500M, 2025). <b>Event producers &amp; AV:</b> Ascential (about &pound;1.2B, 2024), GES ($535M, 2024). Revenue multiples paid: 1.7&times; to 7.3&times;. On 2030 sales that is roughly <b>$27M to $117M</b>. Public examples, not indications that anyone wants to buy us.</p></div>
+  <div class="team"><div class="kick">Team</div>
+   <p><b>Saamer Mansoor</b>, Founder &amp; CEO: CTO at TonDone ($0 to $2M ARR). <b>Chris Cotter</b>, incoming CRO: first go-to-market hire at 3 startups (Newcode, $3M to $10M ARR in 6 months). Advisors in product, events, engineering and finance.</p></div>
+ </div>
+
+ <div class="foot"><span><b>Saamer Mansoor</b>, Founder &amp; CEO &middot; saamer@conferencecaptioning.com &middot; +1-214-683-9508</span><span>Side 2 of 2</span></div>
+</div></section>
+</body></html>

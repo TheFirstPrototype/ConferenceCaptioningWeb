@@ -371,6 +371,8 @@
        LAYOUTS
        ========================================================================== */
 
+    [hidden] { display: none !important; }
+
     /* Slide 1: Hero */
     .hero-layout {
       display: grid;
@@ -1407,6 +1409,8 @@
         </div>
       </div>
 
+      <p style="text-align:center; margin:-0.4vh 0 1.4vh; font-size:0.95rem; color:#fff;"><strong style="color: var(--brand-accent);">VIDEO OUTPUT:</strong> IMAG Lower-Third Overlays &amp; Stage Confidence Monitors (via Local Browser Source, then NDI / SDI from your switcher). No venue WAN.</p>
+
       <div class="av-slide-layout">
         <div class="grid-2x2">
           <div class="glass-card">
@@ -1441,7 +1445,7 @@
       </div>
     </section>
 
-    <section class="slide" data-slide="5" data-aud="org">
+    <section class="slide" data-slide="5" data-aud="org" hidden>
       <div class="slide-header">
         <div class="header-content">
           <div class="slide-eyebrow">Show Day for Organizers</div>
@@ -1594,6 +1598,10 @@
         </div>
       </div>
 
+      <div class="glass-card" style="border-left: 3px solid var(--brand-accent); text-align:center; margin:1.2vh 0; padding-top:1vh; padding-bottom:1vh;">
+        <p class="card-text" style="color:#fff;">📝 <strong>Pre-Event Sample Accuracy Reports &amp; Post-Event AI Transcripts</strong> (Claude-ready + optional local audio recording on Mac)</p>
+      </div>
+
       <!-- Static Client Logos Strip -->
       <div class="logo-grid-static">
         <img class="static-logo-item" src="https://conferencecaptioning.com/images/slider/unnamed.png" alt="Client Logo" onerror="this.style.display='none'">
@@ -1718,9 +1726,9 @@
     <section class="slide" data-slide="10">
       <div class="slide-header">
         <div class="header-content">
-          <div class="slide-eyebrow"><span data-aud="av">AV Commercial Opportunity</span><span data-aud="org">Event Organizer Partner Program</span></div>
-          <h2 class="slide-title"><span data-aud="av">Turn accessibility into a service you can sell.</span><span data-aud="org">Recommend accessibility. Get rewarded for it.</span></h2>
-          <p class="slide-subtitle"><span data-aud="av">You own the client relationship. We handle the captions and translation.</span><span data-aud="org">Make your own events accessible, and earn when peers and associations you recommend sign up.</span></p>
+          <div class="slide-eyebrow"><span data-aud="av">AV Commercial Opportunity</span><span data-aud="org" hidden>Event Organizer Partner Program</span></div>
+          <h2 class="slide-title"><span data-aud="av">Turn accessibility into a service you can sell.</span><span data-aud="org" hidden>Recommend accessibility. Get rewarded for it.</span></h2>
+          <p class="slide-subtitle"><span data-aud="av">You own the client relationship. We handle the captions and translation.</span><span data-aud="org" hidden>Make your own events accessible, and earn when peers and associations you recommend sign up.</span></p>
         </div>
         <div class="slide-logo-badge">
           <img src="https://conferencecaptioning.com/images/logo-white.svg" alt="ConferenceCaptioning Logo" onerror="this.style.display='none'">
@@ -1730,7 +1738,7 @@
       <div class="biz-diagram">
         <div style="text-align:center;">
           <span style="color: var(--brand-accent); font-size: 0.72rem; font-family: var(--font-mono);">YOU</span><br/>
-          <strong data-aud="av">AV COMPANY</strong><strong data-aud="org">EVENT ORGANIZER</strong>
+          <strong data-aud="av">AV COMPANY</strong><strong data-aud="org" hidden>EVENT ORGANIZER</strong>
         </div>
         <div style="font-size: 1.4rem; color: var(--brand-accent);">➔</div>
         <div style="background: rgba(56, 189, 248, 0.15); padding: 6px 16px; border-radius: 8px; border: 1px solid var(--brand-accent); text-align:center;">
@@ -1740,7 +1748,7 @@
         <div style="font-size: 1.4rem; color: var(--brand-accent);">➔</div>
         <div style="text-align:center;">
           <span style="color: var(--brand-accent); font-size: 0.72rem; font-family: var(--font-mono);">CLIENT</span><br/>
-          <strong data-aud="av">EVENT ORGANIZER</strong><strong data-aud="org">PEERS &amp; ASSOCIATIONS</strong>
+          <strong data-aud="av">EVENT ORGANIZER</strong><strong data-aud="org" hidden>PEERS &amp; ASSOCIATIONS</strong>
         </div>
         <div style="font-size: 1.4rem; color: var(--brand-accent);">➔</div>
         <div style="text-align:center;">
@@ -1750,9 +1758,9 @@
       </div>
 
       <div class="glass-card" style="border-left: 4px solid var(--brand-accent);">
-        <h3 class="card-title">💼 <span data-aud="av">New High-Margin Revenue Opportunity</span><span data-aud="org">What your events get</span></h3>
+        <h3 class="card-title">💼 <span data-aud="av">New High-Margin Revenue Opportunity</span><span data-aud="org" hidden>What your events get</span></h3>
         <p class="card-text" style="font-size: 1rem; margin-bottom: 1.2vh;">
-          <span data-aud="av">Offer turnkey accessibility and translation packages right on your AV bid:</span><span data-aud="org">Live captions and translation for your own events, set up by your AV team:</span>
+          <span data-aud="av">Offer turnkey accessibility and translation packages right on your AV bid:</span><span data-aud="org" hidden>Live captions and translation for your own events, set up by your AV team:</span>
         </p>
         <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1vw;">
           <div style="background: rgba(0,0,0,0.3); padding: 10px; border-radius: 8px; font-size: 0.85rem; text-align: center;">
@@ -1771,19 +1779,19 @@
       </div>
 
       <div class="glass-card" style="margin-top: 1.4vh;">
-        <h3 class="card-title">🤝 Partner Program: <span data-aud="av">earn on every client you bring</span><span data-aud="org">earn when you refer events</span></h3>
+        <h3 class="card-title">🤝 Partner Program: <span data-aud="av">earn on every client you bring</span><span data-aud="org" hidden>earn when you refer events</span></h3>
         <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1vw; font-size: 0.85rem; color: #cbd5e1; line-height: 1.4;">
           <div><strong style="color:#fff;">15% to 20% commission</strong><br>Silver (1-2 signed customers a year) earns 15%, Gold (3-5) earns 20%. Platinum (6+) is negotiable. Paid in cash on what the client actually paid for their first event or year.</div>
-          <div><strong style="color:#fff;">Then 10% on repeat business</strong><br>Keep earning 10% of what each client pays for the next 24 months. <span data-aud="av">Recurring revenue from every renewal and repeat event.</span><span data-aud="org">Recurring income from every renewal and repeat event.</span></div>
-          <div><strong style="color:#fff;"><span data-aud="av">Your clients save too</span><span data-aud="org">The people you refer save too</span></strong><br>Referred customers get 10% off their first event or year, so recommending us is an easy yes.<span data-aud="org"> Non-profits can take account credits or a donation instead of cash.</span></div>
+          <div><strong style="color:#fff;">Then 10% on repeat business</strong><br>Keep earning 10% of what each client pays for the next 24 months. <span data-aud="av">Recurring revenue from every renewal and repeat event.</span><span data-aud="org" hidden>Recurring income from every renewal and repeat event.</span></div>
+          <div><strong style="color:#fff;"><span data-aud="av">Your clients save too</span><span data-aud="org" hidden>The people you refer save too</span></strong><br>Referred customers get 10% off their first event or year, so recommending us is an easy yes.<span data-aud="org" hidden> Non-profits can take account credits or a donation instead of cash.</span></div>
           <div><strong style="color:#fff;">Kit and dashboard</strong><br>Ready-to-use texts, a QR code and video clips, plus a portal dashboard of every account you referred and what you earned.</div>
         </div>
         <p style="font-size: 0.78rem; color: var(--text-muted, #94a3b8); margin-top: 1vh;">Credit lasts 180 days from your link, or your code on a demo call. New customers only. Every application is reviewed by hand, and we make every payout ourselves.</p>
       </div>
 
       <div class="bottom-statement">
-        <span data-aud="av"><strong>Add it to your next bid and earn on every client you bring.</strong></span><span data-aud="org"><strong>You know the events and the people who run them. We make accessibility easy to deliver.</strong></span>
-        <span data-aud="av">Apply: <a href="https://conferencecaptioning.com/partners/av-production/" style="color: var(--brand-accent);">conferencecaptioning.com/partners/av-production</a></span><span data-aud="org">Apply: <a href="https://conferencecaptioning.com/partners/event-organizers/" style="color: var(--brand-accent);">conferencecaptioning.com/partners/event-organizers</a></span>
+        <span data-aud="av"><strong>Add it to your next bid and earn on every client you bring.</strong></span><span data-aud="org" hidden><strong>You know the events and the people who run them. We make accessibility easy to deliver.</strong></span>
+        <span data-aud="av">Apply: <a href="https://conferencecaptioning.com/partners/av-production/" style="color: var(--brand-accent);">conferencecaptioning.com/partners/av-production</a></span><span data-aud="org" hidden>Apply: <a href="https://conferencecaptioning.com/partners/event-organizers/" style="color: var(--brand-accent);">conferencecaptioning.com/partners/event-organizers</a></span>
       </div>
     </section>
 
@@ -1795,7 +1803,7 @@
         <div class="header-content">
           <div class="slide-eyebrow">Next Steps</div>
           <h2 class="slide-title">Let's make your next event accessible.</h2>
-          <p class="slide-subtitle"><span data-aud="av">You own the client relationship. We make the accessibility part easy to deliver, in four simple steps.</span><span data-aud="org">Ready to deploy in four simple steps at your next event.</span></p>
+          <p class="slide-subtitle"><span data-aud="av">You own the client relationship. We make the accessibility part easy to deliver, in four simple steps.</span><span data-aud="org" hidden>Ready to deploy in four simple steps at your next event.</span></p>
         </div>
         <div class="slide-logo-badge">
           <img src="https://conferencecaptioning.com/images/logo-white.svg" alt="ConferenceCaptioning Logo" onerror="this.style.display='none'">
@@ -1893,7 +1901,7 @@
       // Audience switch: ?audience=organizer shows the event-organizer variants; default is AV.
       const audParam = (new URLSearchParams(window.location.search).get('audience') || '').toLowerCase();
       const aud = ['organizer', 'organiser', 'organizers', 'org'].includes(audParam) ? 'org' : 'av';
-      document.querySelectorAll('[data-aud]').forEach((el) => { if (el.dataset.aud !== aud) el.remove(); });
+      document.querySelectorAll('[data-aud]').forEach((el) => { if (el.dataset.aud !== aud) el.remove(); else el.removeAttribute('hidden'); });
 
       let currentSlideIndex = 0;
       const slides = document.querySelectorAll('.slide');

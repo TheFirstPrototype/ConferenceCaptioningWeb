@@ -407,7 +407,7 @@ You can find the code of your language here - https://www.w3schools.com/tags/ref
                         <div class="row">
                             <div class="col-lg-6 mb-md-40">
                                 <h2 class="section-title mb-20" style="text-align:left;">Your device becomes the AI captioning server</h2>
-                                <p>Install ConferenceCaptioning on your device and it transcribes and translates speech on the device itself, using Apple&#x27;s Neural Engine or Windows GPU+NPU for the best performance. Every screen on the same local network shows broadcast-quality captions, with no internet anywhere in the chain and no captioning hardware to buy or rent.</p>
+                                <p>Install ConferenceCaptioning on your device and it transcribes and translates speech on the device itself, using the Apple Neural Engine, or the GPU and NPU on Windows and Android, for the best performance. Every screen on the same local network shows broadcast-quality captions, with no internet anywhere in the chain and no captioning hardware to buy or rent.</p>
                                 <p class="mt-20" style="font-size:17px;"><strong style="color:#fff;">The AI runs on your device, not in a data center.</strong> Most captioning tools send every word your speakers say to remote servers. Here, speech is transcribed and translated on the machine in the room, and the audio is never uploaded, stored, or used to train AI.</p>
                                 <p class="mt-20" style="font-size:17px;"><strong style="color:#fff;">IMAG &amp; stage confidence monitors.</strong> AV teams add our generated local URL to OBS, vMix, or ProPresenter as a Browser Source with a chroma-key background, feeding clean customizable lower-third overlays straight to IMAG screens and stage monitors over the local LAN. That feed never touches the venue&rsquo;s public internet.</p>
                                 <p class="mt-20" style="font-size:15px;opacity:.85;">Attendees can follow on their own phones too: share a QR code to a public link and they read along over their mobile data, with nothing to join or install. Prefer to stay fully offline? They can join the same local Wi-Fi instead.</p>
@@ -1417,8 +1417,8 @@ You can find the code of your language here - https://www.w3schools.com/tags/ref
                                 <p>ConferenceCaptioning is live captioning and real-time translation software for in-person conferences, events, meetings, seminars, and church services. It turns a speaker's audio into captions on stage screens and on attendees' own phones, with translation into 50+ languages. It is built by the team behind the BeAware Deaf Assistant app.</p>
                             </details>
                             <details class="faq-item">
-                                <summary>Does it work on Windows, or only on Apple devices?</summary>
-                                <p>Both. The native app runs on Mac, iPad, and iPhone and performs best there, because it uses Apple&#x27;s Neural Engine for on-device AI. On Windows, or any computer with Google Chrome, the <a href="https://conferencecaptioning.com/blog/conference-captioning-chrome-extension-on-device-ai/">ConferenceCaptioning Chrome extension</a> runs speech recognition on-device too, and works offline once its speech model is downloaded. Hot-failover redundancy currently requires Apple devices.</p>
+                                <summary>Does it work on Windows and Android, or only on Apple devices?</summary>
+                                <p>It works on all of them. The native app runs on Mac, iPad, iPhone, and Android (Android 14 or later) and performs best there, because it uses the Apple Neural Engine on Apple devices and the GPU and NPU on Android for on-device AI. On Windows, or any computer with Google Chrome, the <a href="https://conferencecaptioning.com/blog/conference-captioning-chrome-extension-on-device-ai/">ConferenceCaptioning Chrome extension</a> runs speech recognition on-device too, and works offline once its speech model is downloaded. Hot-failover redundancy requires the native app on Apple or Android devices.</p>
                             </details>
                             <details class="faq-item">
                                 <summary>Can I use it for in-person meetings and town halls?</summary>
@@ -1438,7 +1438,7 @@ You can find the code of your language here - https://www.w3schools.com/tags/ref
                             </details>
                             <details class="faq-item">
                                 <summary>Does it really work with no internet at all?</summary>
-                                <p>Yes. Installing ConferenceCaptioning turns a Mac, iPad, or iPhone, or a Windows PC through our Chrome extension, into an AI captioning and translation server, so transcription, translation, and captions on every screen connected to the same local network run with no internet at all, even in a fully air-gapped setup. Attendees usually read along on their own phones through a QR code to a public link, which uses their mobile data so they don't have to join anything. They can also join the local Wi-Fi to stay fully offline.</p>
+                                <p>Yes. Installing ConferenceCaptioning turns a Mac, iPad, iPhone, or Android device, or a Windows PC through our Chrome extension, into an AI captioning and translation server, so transcription, translation, and captions on every screen connected to the same local network run with no internet at all, even in a fully air-gapped setup. Attendees usually read along on their own phones through a QR code to a public link, which uses their mobile data so they don't have to join anything. They can also join the local Wi-Fi to stay fully offline.</p>
                             </details>
                             <details class="faq-item">
                                 <summary>Do I need to order a hardwired internet line from the venue?</summary>
@@ -1466,7 +1466,7 @@ You can find the code of your language here - https://www.w3schools.com/tags/ref
                             </details>
                             <details class="faq-item">
                                 <summary>What happens if the captioning computer fails mid-event?</summary>
-                                <p>A backup Mac or iPad on the same local network takes over automatically. The caption display checks the primary every 500 milliseconds, and after the number of missed checks you choose (4 by default), captions switch to the backup in as little as half a second, or about two seconds at the default setting, with no page refresh, while an alert email goes to your AV lead. Hot failover is included in the Enterprise plan. <a href="https://conferencecaptioning.com/blog/zero-downtime-live-captions-hot-failover-redundancy/">See the hot-failover setup guide</a>.</p>
+                                <p>A backup Mac, iPad or Android device on the same local network takes over automatically. The caption display checks the primary every 500 milliseconds, and after the number of missed checks you choose (4 by default), captions switch to the backup in as little as half a second, or about two seconds at the default setting, with no page refresh, while an alert email goes to your AV lead. Hot failover is included in the Enterprise plan. <a href="https://conferencecaptioning.com/blog/zero-downtime-live-captions-hot-failover-redundancy/">See the hot-failover setup guide</a>.</p>
                             </details>
                             <details class="faq-item">
                                 <summary>Is my event&#x27;s audio sent to a data center or used to train AI?</summary>
@@ -1832,7 +1832,8 @@ You can find the code of your language here - https://www.w3schools.com/tags/ref
         ]
       },
       "sameAs": [
-        "https://apps.apple.com/app/id6450253525"
+        "https://apps.apple.com/app/id6450253525",
+        "https://play.google.com/store/apps/details?id=com.conference.captioning"
       ]
     },
     {
@@ -1852,7 +1853,7 @@ You can find the code of your language here - https://www.w3schools.com/tags/ref
       "description": "Live captioning and real-time translation software for events, conferences, meetings and churches, with sub-second latency, 50+ languages and on-device AI that works offline.",
       "url": "https://conferencecaptioning.com/",
       "applicationCategory": "BusinessApplication",
-      "operatingSystem": "macOS, iPadOS, iOS, Windows (Chrome extension), Web",
+      "operatingSystem": "macOS, iPadOS, iOS, Android 14+, Windows (Chrome extension), Web",
       "publisher": {
         "@id": "https://conferencecaptioning.com/#org"
       },
@@ -1860,7 +1861,7 @@ You can find the code of your language here - https://www.w3schools.com/tags/ref
         "AI runs on your device, not in a data center",
         "Live captions with under 1 second latency",
         "Real-time translation into 50+ languages, up to 5 at once",
-        "Turns a Mac, iPad, iPhone or Windows PC into an offline AI captioning server",
+        "Turns a Mac, iPad, iPhone, Android device or Windows PC into an offline AI captioning server",
         "Broadcast-quality captions on every screen on the local network",
         "Attendees view via QR code in the browser, no app",
         "OBS, vMix, ProPresenter and H2R Graphics overlays",
@@ -1922,10 +1923,10 @@ You can find the code of your language here - https://www.w3schools.com/tags/ref
         },
         {
           "@type": "Question",
-          "name": "Does it work on Windows, or only on Apple devices?",
+          "name": "Does it work on Windows and Android, or only on Apple devices?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Both. The native app runs on Mac, iPad, and iPhone and performs best there, because it uses Apple's Neural Engine for on-device AI. On Windows, or any computer with Google Chrome, the ConferenceCaptioning Chrome extension runs speech recognition on-device too, and works offline once its speech model is downloaded. Hot-failover redundancy currently requires Apple devices."
+            "text": "It works on all of them. The native app runs on Mac, iPad, iPhone, and Android (Android 14 or later) and performs best there, because it uses the Apple Neural Engine on Apple devices and the GPU and NPU on Android for on-device AI. On Windows, or any computer with Google Chrome, the ConferenceCaptioning Chrome extension runs speech recognition on-device too, and works offline once its speech model is downloaded. Hot-failover redundancy requires the native app on Apple or Android devices."
           }
         },
         {
@@ -1965,7 +1966,7 @@ You can find the code of your language here - https://www.w3schools.com/tags/ref
           "name": "Does it really work with no internet at all?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Installing ConferenceCaptioning turns a Mac, iPad, or iPhone, or a Windows PC through our Chrome extension, into an AI captioning and translation server, so transcription, translation, and captions on every screen connected to the same local network run with no internet at all, even in a fully air-gapped setup. Attendees usually read along on their own phones through a QR code to a public link, which uses their mobile data so they don't have to join anything. They can also join the local Wi-Fi to stay fully offline."
+            "text": "Yes. Installing ConferenceCaptioning turns a Mac, iPad, iPhone, or Android device, or a Windows PC through our Chrome extension, into an AI captioning and translation server, so transcription, translation, and captions on every screen connected to the same local network run with no internet at all, even in a fully air-gapped setup. Attendees usually read along on their own phones through a QR code to a public link, which uses their mobile data so they don't have to join anything. They can also join the local Wi-Fi to stay fully offline."
           }
         },
         {
@@ -2021,7 +2022,7 @@ You can find the code of your language here - https://www.w3schools.com/tags/ref
           "name": "What happens if the captioning computer fails mid-event?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A backup Mac or iPad on the same local network takes over automatically. The caption display checks the primary every 500 milliseconds, and after the number of missed checks you choose (4 by default), captions switch to the backup in as little as half a second, or about two seconds at the default setting, with no page refresh, while an alert email goes to your AV lead. Hot failover is included in the Enterprise plan. See the hot-failover setup guide."
+            "text": "A backup Mac, iPad or Android device on the same local network takes over automatically. The caption display checks the primary every 500 milliseconds, and after the number of missed checks you choose (4 by default), captions switch to the backup in as little as half a second, or about two seconds at the default setting, with no page refresh, while an alert email goes to your AV lead. Hot failover is included in the Enterprise plan. See the hot-failover setup guide."
           }
         },
         {

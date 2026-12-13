@@ -237,7 +237,7 @@ You can find the code of your language here - https://www.w3schools.com/tags/ref
                                 On-Device AI Captioning for Professional AV Engineer Broadcasts.
                             </h1>
                             <h3 class="hs-line-6 mb-60 mb-xs-40 wow fadeInUpShort" data-wow-delay=".2s" style="color:#c5c6c7; max-width: 800px;">
-                                Turn a Mac, iPad, or iPhone into an offline AI captioning server (or a Windows PC through our Chrome extension) and eliminate the cloud bottleneck for mission-critical broadcasts. Sub-1000ms latency, zero internet requirement, and seamless integration into your SDI/NDI signal chain.
+                                Turn a Mac, iPad, iPhone, or Android device into an offline AI captioning server (or a Windows PC through our Chrome extension) and eliminate the cloud bottleneck for mission-critical broadcasts. Sub-1000ms latency, zero internet requirement, and seamless integration into your SDI/NDI signal chain.
                             </h3>
                             <div class="local-scroll wow fadeInUpShort" data-wow-delay=".3s">
                                 <a href="https://conferencecaptioning.com/portal" class="btn btn-mod btn-w btn-medium btn-round me-md-1 mb-xs-10" style="background:#45a29e; color:#0b0c10; font-weight:bold; border-color:#45a29e;">
@@ -510,7 +510,7 @@ You can find the code of your language here - https://www.w3schools.com/tags/ref
                             With Conference Captioning, the translations keep scrolling.
                         </p>
                         <p style="color:#c5c6c7; font-size:1.1rem; line-height:1.6; margin-top:20px; margin-bottom:0;">
-                            And if the captioning computer itself fails? With the Enterprise plan, a backup Mac or iPad on the local network takes over the caption feed in as little as half a second (about two seconds at the default setting), with no page refresh, and your AV lead gets an alert email. <a href="https://conferencecaptioning.com/blog/zero-downtime-live-captions-hot-failover-redundancy/" style="color:#66fcf1;">See the hot-failover setup guide &rarr;</a>
+                            And if the captioning computer itself fails? With the Enterprise plan, a backup Mac, iPad or Android device on the local network takes over the caption feed in as little as half a second (about two seconds at the default setting), with no page refresh, and your AV lead gets an alert email. <a href="https://conferencecaptioning.com/blog/zero-downtime-live-captions-hot-failover-redundancy/" style="color:#66fcf1;">See the hot-failover setup guide &rarr;</a>
                         </p>
                     </div>
                 </div>
@@ -572,8 +572,8 @@ You can find the code of your language here - https://www.w3schools.com/tags/ref
                                 <p>Feed it from your existing chain: XLR or USB through an audio interface, a virtual sound card, Dante, or NDI.</p>
                             </details>
                             <details class="faq-item">
-                                <summary>Does it work on Windows, or only on Apple devices?</summary>
-                                <p>Both. The native app runs on Mac, iPad, and iPhone and performs best there, because it uses Apple&#x27;s Neural Engine for on-device AI. On Windows, or any computer with Google Chrome, the <a href="https://conferencecaptioning.com/blog/conference-captioning-chrome-extension-on-device-ai/">ConferenceCaptioning Chrome extension</a> runs speech recognition on-device too, and works offline once its speech model is downloaded. Hot-failover redundancy currently requires Apple devices.</p>
+                                <summary>Does it work on Windows and Android, or only on Apple devices?</summary>
+                                <p>It works on all of them. The native app runs on Mac, iPad, iPhone, and Android (Android 14 or later) and performs best there, because it uses the Apple Neural Engine on Apple devices and the GPU and NPU on Android for on-device AI. On Windows, or any computer with Google Chrome, the <a href="https://conferencecaptioning.com/blog/conference-captioning-chrome-extension-on-device-ai/">ConferenceCaptioning Chrome extension</a> runs speech recognition on-device too, and works offline once its speech model is downloaded. Hot-failover redundancy requires the native app on Apple or Android devices.</p>
                             </details>
                             <details class="faq-item">
                                 <summary>Which production tools does it work with?</summary>
@@ -589,7 +589,7 @@ You can find the code of your language here - https://www.w3schools.com/tags/ref
                             </details>
                             <details class="faq-item">
                                 <summary>What happens if the captioning computer fails mid-show?</summary>
-                                <p>A backup Mac or iPad on the same local network takes over automatically. The caption display checks the primary every 500 milliseconds, and after the number of missed checks you choose (4 by default), captions switch to the backup in as little as half a second, or about two seconds at the default setting, with no page refresh, while an alert email goes to your AV lead. Hot failover is included in the Enterprise plan. <a href="https://conferencecaptioning.com/blog/zero-downtime-live-captions-hot-failover-redundancy/">See the hot-failover setup guide</a>.</p>
+                                <p>A backup Mac, iPad or Android device on the same local network takes over automatically. The caption display checks the primary every 500 milliseconds, and after the number of missed checks you choose (4 by default), captions switch to the backup in as little as half a second, or about two seconds at the default setting, with no page refresh, while an alert email goes to your AV lead. Hot failover is included in the Enterprise plan. <a href="https://conferencecaptioning.com/blog/zero-downtime-live-captions-hot-failover-redundancy/">See the hot-failover setup guide</a>.</p>
                             </details>
                             <details class="faq-item">
                                 <summary>Can it caption and translate at the same time?</summary>
@@ -841,10 +841,10 @@ You can find the code of your language here - https://www.w3schools.com/tags/ref
         },
         {
           "@type": "Question",
-          "name": "Does it work on Windows, or only on Apple devices?",
+          "name": "Does it work on Windows and Android, or only on Apple devices?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Both. The native app runs on Mac, iPad, and iPhone and performs best there, because it uses Apple's Neural Engine for on-device AI. On Windows, or any computer with Google Chrome, the ConferenceCaptioning Chrome extension runs speech recognition on-device too, and works offline once its speech model is downloaded. Hot-failover redundancy currently requires Apple devices."
+            "text": "It works on all of them. The native app runs on Mac, iPad, iPhone, and Android (Android 14 or later) and performs best there, because it uses the Apple Neural Engine on Apple devices and the GPU and NPU on Android for on-device AI. On Windows, or any computer with Google Chrome, the ConferenceCaptioning Chrome extension runs speech recognition on-device too, and works offline once its speech model is downloaded. Hot-failover redundancy requires the native app on Apple or Android devices."
           }
         },
         {
@@ -876,7 +876,7 @@ You can find the code of your language here - https://www.w3schools.com/tags/ref
           "name": "What happens if the captioning computer fails mid-show?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A backup Mac or iPad on the same local network takes over automatically. The caption display checks the primary every 500 milliseconds, and after the number of missed checks you choose (4 by default), captions switch to the backup in as little as half a second, or about two seconds at the default setting, with no page refresh, while an alert email goes to your AV lead. Hot failover is included in the Enterprise plan. See the hot-failover setup guide."
+            "text": "A backup Mac, iPad or Android device on the same local network takes over automatically. The caption display checks the primary every 500 milliseconds, and after the number of missed checks you choose (4 by default), captions switch to the backup in as little as half a second, or about two seconds at the default setting, with no page refresh, while an alert email goes to your AV lead. Hot failover is included in the Enterprise plan. See the hot-failover setup guide."
           }
         },
         {

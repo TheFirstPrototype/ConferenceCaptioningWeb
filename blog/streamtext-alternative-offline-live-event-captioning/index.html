@@ -82,7 +82,7 @@
           "name": "How do AV teams put live captions on IMAG screens without internet?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Run ConferenceCaptioning on a Mac, iPad or iPhone on the production network, copy the local overlay URL it serves, add it as a Browser Source in OBS, vMix or ProPresenter with a chroma-key background, and send the keyed result through your switcher to the IMAG screens and confidence monitors."
+            "text": "Run ConferenceCaptioning on a Mac, iPad, iPhone or Android device on the production network, copy the local overlay URL it serves, add it as a Browser Source in OBS, vMix or ProPresenter with a chroma-key background, and send the keyed result through your switcher to the IMAG screens and confidence monitors."
           }
         },
         {
@@ -350,14 +350,14 @@
           <table>
             <thead><tr><th scope="col">Criteria</th><th scope="col">StreamText.net</th><th scope="col">ConferenceCaptioning</th></tr></thead>
             <tbody>
-              <tr><th scope='row'>Core design</th><td>Cloud service that delivers text from a human captioner or its automated (ASR) captions to viewers</td><td>AI runs on your Mac, iPad or iPhone (Windows through our Chrome extension)</td></tr>
+              <tr><th scope='row'>Core design</th><td>Cloud service that delivers text from a human captioner or its automated (ASR) captions to viewers</td><td>AI runs on your Mac, iPad, iPhone or Android device (Windows through our Chrome extension)</td></tr>
               <tr><th scope='row'>Internet</th><td>Needs an internet connection</td><td>Local-network captions can run with no venue internet; fully disconnected operation is listed on Conference &amp; Enterprise</td></tr>
               <tr><th scope='row'>Pricing model</th><td><a href="https://streamtext.net/features-and-pricing/" rel="nofollow noopener" target="_blank">Per-minute usage</a>, plus any human captioner’s fee</td><td>Free plan; $100 per day or $400 per month billed annually; Enterprise quoted</td></tr>
               <tr><th scope='row'>Caption delay</th><td>Depends on the captioner or engine and the network</td><td>0.60 s average per word (Rapid engine, Apple M4, our benchmark)</td></tr>
               <tr><th scope='row'>Testing before the event</th><td>Ask the provider; glossaries are supported</td><td>Sample Accuracy Report on your own speaker audio, plus custom vocabulary</td></tr>
               <tr><th scope='row'>Translation</th><td>Machine translation, priced per minute per language</td><td>50+ languages, up to 5 at once, plus translated headset audio</td></tr>
               <tr><th scope='row'>Switcher and screens</th><td>Web viewer, embed and platform integrations</td><td>Local Browser Source URL for OBS, vMix, ProPresenter and H2R Graphics, with chroma key; Stream Deck and Companion control</td></tr>
-              <tr><th scope='row'>Redundancy</th><td>Relies on the service and your internet connection</td><td>Backup Apple device takes over in 0.5 s at the fastest setting (about 2 s by default); Enterprise plan</td></tr>
+              <tr><th scope='row'>Redundancy</th><td>Relies on the service and your internet connection</td><td>Backup Apple or Android device takes over in 0.5 s at the fastest setting (about 2 s by default); Enterprise plan</td></tr>
               <tr><th scope='row'>After the event</th><td>Transcripts from the service</td><td>Downloadable transcripts, optional audio recording on Mac, read-only AI connector</td></tr>
             </tbody>
           </table>
@@ -384,7 +384,7 @@
           </div>
 
           <h2>Reliability: a backup that takes over by itself</h2>
-          <p>A second Apple device on the same network can stand by and take over if the first one fails. This is listed on the Conference &amp; Enterprise plan.</p>
+          <p>A second Apple or Android device on the same network can stand by and take over if the first one fails. This is listed on the Conference &amp; Enterprise plan.</p>
 <figure><img src="https://conferencecaptioning.com/deck/failover.png" alt="App settings for a primary and a backup device, and a phone notification after failover" loading="lazy" style="width:100%;height:auto;"><figcaption>Setting up the primary and backup devices.</figcaption></figure>
 
           <h2>Reducing show-day risk and reusing the content</h2>
@@ -397,7 +397,7 @@
           <h3>Can ConferenceCaptioning replace StreamText for ADA-compliant events?</h3>
           <p>It can replace it where automated captions are an effective way to communicate, but no tool makes an event ADA compliant by itself. The ADA asks for effective communication, which depends on the attendee and the setting. If an attendee asks for a human CART captioner, or the content is high stakes, provide one. Test on your own audio before deciding.</p>
           <h3>How do AV teams put live captions on IMAG screens without internet?</h3>
-          <p>Run ConferenceCaptioning on a Mac, iPad or iPhone on the production network, copy the local overlay URL it serves, add it as a Browser Source in OBS, vMix or ProPresenter with a chroma-key background, and send the keyed result through your switcher to the IMAG screens and confidence monitors.</p>
+          <p>Run ConferenceCaptioning on a Mac, iPad, iPhone or Android device on the production network, copy the local overlay URL it serves, add it as a Browser Source in OBS, vMix or ProPresenter with a chroma-key background, and send the keyed result through your switcher to the IMAG screens and confidence monitors.</p>
           <h3>How much does ConferenceCaptioning cost compared to per-minute captioning tools?</h3>
           <p>There is a free plan with a 20-minute limit per stream. Standard is $100 per day for smaller events or $400 per month billed annually, with no streaming time limit. Fully disconnected operation and multi-system failover are listed on the Conference and Enterprise plan, which is quoted. Non-profit discounts are available. Per-minute services are billed by usage, so compare against your own scheduled hours, rooms and languages.</p>
           <h3>Can we test caption accuracy on our speakers’ terminology before our conference?</h3>

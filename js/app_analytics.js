@@ -82,13 +82,13 @@ function postCall(url, myJSObject) {
    },
    complete: function(data) {
     console.log("Done");
-    // if (navigator.vendor.includes("Apple") || navigator.userAgent.includes("Safari")){
+    // Android devices go to Google Play; everything else to the App Store
+    if (/Android/i.test(navigator.userAgent)) {
+      window.location.href = "https://play.google.com/store/apps/details?id=com.conference.captioning"
+    } else {
       window.location.href = "https://apps.apple.com/app/conference-live-captioning/id6450253525"
-    // }
-    // else {
-    //   window.location.href = "https://play.google.com/store/apps/details?id=com.beaware.deafassistant"
-    // }
-   }
+    }
+ }
 
  });
 }

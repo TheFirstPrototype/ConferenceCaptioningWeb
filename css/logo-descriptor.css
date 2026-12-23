@@ -1,0 +1,34 @@
+/* Native-language descriptor to the right of the nav logo on localized home pages.
+   Everything scales from --lw (the logo image width); the logo SVG is 2192x468. */
+.nav-logo-wrap .logo.has-descriptor { --lw: 188px; max-width: none; gap: calc(var(--lw) * .05); direction: ltr; }
+.nav-logo-wrap .logo.has-descriptor img { width: var(--lw); height: auto; flex: none; }
+.logo-descriptor {
+    display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start;
+    height: calc(var(--lw) * .2135); flex: none; white-space: nowrap; text-transform: uppercase;
+    font-family: "League Spartan", "Didact Gothic", sans-serif; font-weight: 600;
+    font-size: calc(var(--lw) * .106); line-height: 1.05;
+}
+.logo-descriptor .ld-1 { color: #fff; }                                       /* solid white, like CONFERENCE */
+.logo-descriptor .ld-2 { color: #71A8D3; }                                       /* blue, like CAPTIONING */
+
+/* Desktop nav is a single row: shrink logo block and menu together so it never wraps */
+@media only screen and (min-width: 1025px) and (max-width: 1400px) {
+    .nav-logo-wrap .logo.has-descriptor { --lw: clamp(140px, 13vw, 188px); }
+    .nav-logo-wrap { margin-right: 0; }
+    .main-nav:has(.has-descriptor) .inner-nav ul { font-size: clamp(14px, 1.3vw, 16px); }
+    .main-nav:has(.has-descriptor) .inner-nav ul li { margin-left: clamp(10px, 1.4vw, 23px); }
+}
+@media only screen and (min-width: 1025px) and (max-width: 1200px) {
+    .main-nav:has(.has-descriptor) .inner-nav ul li { margin-left: clamp(8px, 1.1vw, 14px); }
+}
+@media only screen and (max-width: 767px) { .nav-logo-wrap .logo.has-descriptor { --lw: 140px; } }
+@media only screen and (max-width: 374px) { .nav-logo-wrap .logo.has-descriptor { --lw: 116px; } }
+
+/* Per-script fonts (each page loads only the family it needs) */
+.logo-descriptor[lang="ru"], .logo-descriptor[lang="uk"] { font-family: "Didact Gothic", sans-serif; font-weight: 400; }
+.logo-descriptor[lang="ar"], .logo-descriptor[lang="fa"], .logo-descriptor[lang="ur"] { font-family: "Noto Sans Arabic", sans-serif; align-items: flex-start; }
+.logo-descriptor[lang="hi"] { font-family: "Noto Sans Devanagari", sans-serif; }
+.logo-descriptor[lang="zh-Hans"] { font-family: "Noto Sans SC", sans-serif; }
+.logo-descriptor[lang="zh-Hant"] { font-family: "Noto Sans TC", sans-serif; }
+.logo-descriptor[lang="ja"] { font-family: "Noto Sans JP", sans-serif; }
+.logo-descriptor[lang="ko"] { font-family: "Noto Sans KR", sans-serif; }

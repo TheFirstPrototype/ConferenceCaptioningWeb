@@ -26,7 +26,7 @@ Conference Captioning is the fastest live translation and transcription software
 - **Effortless Compliance**: Ensures fully ADA (Americans with Disabilities Act), ACA (Accessible Canada Act), and EAA (European Accessibility Act) compliant communication.
 - **Platforms**: The native app runs on Mac, iPad, iPhone and Android (Android 14 or later; on-device AI uses the Apple Neural Engine on Apple devices and the GPU and NPU on Android). Windows and other computers can use the Chrome extension. The caption server and hot failover work on Android as well. Google Play: https://play.google.com/store/apps/details?id=com.conference.captioning
 - **Bring Your Own Device (BYOD)**: Attendees scan a custom QR code at the venue and read live captions or translations directly in their standard web browser. No app download is required.
-- **Ultra-Low Latency & High Accuracy**: Employs cutting-edge speech models to achieve sub-1000ms latency and high accuracy with punctuation.
+- **Low Latency & High Accuracy**: Employs on-device speech models for low latency (0.60 s average per word in our published test) and high accuracy with punctuation. Measured numbers and their limits are in the "Measured accuracy and delay" section below.
 - **Multilingual Support**: Supports simultaneous translation to up to 5 languages with a pool of 50+ languages to choose from.
 
 ### Measured accuracy and delay

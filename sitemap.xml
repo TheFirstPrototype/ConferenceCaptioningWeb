@@ -6,7 +6,7 @@
             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
       <loc>https://conferencecaptioning.com/</loc>
-      <lastmod>2026-09-28T00:00:00+00:00</lastmod>
+      <lastmod>2026-12-25T00:00:00+00:00</lastmod>
       <priority>1.00</priority>
   </url>
   <url>
@@ -375,7 +375,7 @@
   </url>
   <url>
     <loc>https://conferencecaptioning.com/executive-summary/</loc>
-    <lastmod>2026-09-28T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-25T00:00:00+00:00</lastmod>
     <priority>0.70</priority>
   </url>
   <url>
@@ -435,7 +435,7 @@
   </url>
   <url>
     <loc>https://conferencecaptioning.com/benchmark/</loc>
-    <lastmod>2026-10-05T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-25T00:00:00+00:00</lastmod>
     <priority>0.90</priority>
   </url>
   <url>
@@ -470,17 +470,17 @@
   </url>
   <url>
     <loc>https://conferencecaptioning.com/offline-event-translation/</loc>
-    <lastmod>2026-10-12T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-25T00:00:00+00:00</lastmod>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://conferencecaptioning.com/conference-captioning-vs-cloud-translation/</loc>
-    <lastmod>2026-10-12T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-25T00:00:00+00:00</lastmod>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://conferencecaptioning.com/blog/streamtext-alternative-offline-live-event-captioning/</loc>
-    <lastmod>2026-12-11T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-25T00:00:00+00:00</lastmod>
     <priority>0.70</priority>
   </url>
   <url>

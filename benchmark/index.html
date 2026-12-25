@@ -274,11 +274,10 @@
     <span class="chip">1&times; real-time playback</span><span class="chip">173 s of continuous speech</span><span class="chip">English</span>
   </div>
 
-  <div class="glass" id="check-it-yourself" style="margin-top:22px">
-    <p><b>Check it yourself.</b> The audio is NASA&rsquo;s <a href="https://www.youtube.com/watch?v=Ir2X1-FjDxg&t=398s" target="_blank" rel="noopener" style="color:var(--brand-accent)">Artemis II post-splashdown news conference (April 10, 2026)</a>. Open it at <b>6:38</b> (the link jumps there); the test runs from 6:38 to 9:31, from &ldquo;They are Amit Kshatriya&hellip;&rdquo; to &ldquo;&hellip;I&rsquo;ll hand it over to Dr. Glaze.&rdquo; Press play and watch our captions beside it, or <a href="#reproduce" style="color:var(--brand-accent)">score the engine of your choice on the same clip</a>.</p>
-  </div>
 
   <div class="kpis" id="key-numbers"><div class="glass kpi" id="kpi-best-clear"><div class="label">Most accurate, clear speech</div><div class="value">99.65%</div><div class="who">Rapid &middot; word accuracy on 3 min 42 s of read English (public LibriSpeech audio); <a href="#english-clear-speech">how this was chosen</a></div></div><div class="glass kpi" id="kpi-accuracy"><div class="label">Most accurate, news conference</div><div class="value">97.2%</div><div class="who">Mix &middot; word accuracy (2.8% word error rate)</div></div><div class="glass kpi" id="kpi-speed"><div class="label">Fastest captions</div><div class="value">0.60 s</div><div class="who">Rapid &middot; average delay per word</div></div><div class="glass kpi" id="kpi-words"><div class="label">Words checked</div><div class="value">562</div><div class="who">in 173 s of real-time speech</div></div><div class="glass kpi" id="kpi-privacy"><div class="label">Privacy</div><div class="value">On-device</div><div class="who">audio never leaves the device; both engines transcribe locally</div></div></div>
+
+
 
 
 
@@ -323,6 +322,9 @@
   <section id="accuracy">
     <h2 id="accuracy-heading">Accuracy on a news conference (earlier test, October 2026)</h2>
     <p class="sub" id="accuracy-explainer"><b>Word accuracy</b> is the share of the words in a corrected, word-for-word reference that were captioned correctly: 100% minus the <b>word error rate</b>, where word error rate is <b>(wrong + missed + extra words) &divide; words in the reference</b>. The reference has 562 words (not counting filler sounds).</p>
+  <div class="glass" id="check-it-yourself" style="margin:16px 0">
+    <p><b>Check it yourself.</b> The audio is NASA&rsquo;s <a href="https://www.youtube.com/watch?v=Ir2X1-FjDxg&t=398s" target="_blank" rel="noopener" style="color:var(--brand-accent)">Artemis II post-splashdown news conference (April 10, 2026)</a>. Open it at <b>6:38</b> (the link jumps there); the test runs from 6:38 to 9:31, from &ldquo;They are Amit Kshatriya&hellip;&rdquo; to &ldquo;&hellip;I&rsquo;ll hand it over to Dr. Glaze.&rdquo; Press play and watch our captions beside it, or <a href="#reproduce" style="color:var(--brand-accent)">score the engine of your choice on the same clip</a>.</p>
+  </div>
     <div class="glass" id="accuracy-chart"><div class="bars" id="accuracy-bars">
         <div class="bar-row" id="accuracy-bar-rapid"><div class="bar-name">Rapid<small>System speech service<br>4.8% word error rate<br>94.2% accuracy counting every word</small></div><div class="track" role="img" aria-label="Rapid: 95.2%"><div class="fill" style="width:95.20%;background:#10b981">95.2%</div></div></div>
         <div class="bar-row" id="accuracy-bar-mix"><div class="bar-name">Mix<small>Large model + pause detection<br>2.8% word error rate<br>97.2% accuracy counting every word</small></div><div class="track" role="img" aria-label="Mix: 97.2%"><div class="fill" style="width:97.20%;background:#a78bfa">97.2%</div></div></div>

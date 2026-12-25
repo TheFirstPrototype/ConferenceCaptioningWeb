@@ -1,0 +1,214 @@
+{
+ "stretch": [
+  {
+   "engine": "Rapid",
+   "ref_words": 573,
+   "errors_adjusted": 2,
+   "accuracy_adjusted_pct": 99.65,
+   "accuracy_strict_pct": 98.24,
+   "examples": {
+    "word ending": [],
+    "close respelling": [],
+    "sound-alike": [
+     [
+      "man",
+      "men"
+     ]
+    ],
+    "dropped": [],
+    "added": [],
+    "other word": [
+     [
+      "chiaroscurist",
+      "cuiroscurus"
+     ]
+    ],
+    "garbled stretch": []
+   }
+  },
+  {
+   "engine": "Mix",
+   "ref_words": 573,
+   "errors_adjusted": 11,
+   "accuracy_adjusted_pct": 98.08,
+   "accuracy_strict_pct": 96.48,
+   "examples": {
+    "word ending": [],
+    "close respelling": [
+     [
+      "nunkie",
+      "nunky"
+     ],
+     [
+      "balaams",
+      "balams"
+     ]
+    ],
+    "sound-alike": [
+     [
+      "man",
+      "men"
+     ]
+    ],
+    "dropped": [
+     [
+      "the",
+      ""
+     ],
+     [
+      "get",
+      ""
+     ]
+    ],
+    "added": [
+     [
+      " ",
+      "or"
+     ],
+     [
+      " ",
+      "and"
+     ],
+     [
+      " ",
+      "the"
+     ],
+     [
+      " ",
+      "and"
+     ],
+     [
+      " ",
+      "but"
+     ]
+    ],
+    "other word": [
+     [
+      "chiaroscurist",
+      "curoscurist"
+     ]
+    ],
+    "garbled stretch": []
+   }
+  },
+  {
+   "engine": "Enhanced",
+   "ref_words": 573,
+   "errors_adjusted": 5,
+   "accuracy_adjusted_pct": 99.13,
+   "accuracy_strict_pct": 97.71,
+   "examples": {
+    "word ending": [],
+    "close respelling": [
+     [
+      "solon",
+      "salon"
+     ]
+    ],
+    "sound-alike": [
+     [
+      "man",
+      "men"
+     ],
+     [
+      "phronsie",
+      "franzi"
+     ]
+    ],
+    "dropped": [
+     [
+      "nunkie",
+      ""
+     ]
+    ],
+    "added": [],
+    "other word": [
+     [
+      "unc",
+      "unknunky"
+     ]
+    ],
+    "garbled stretch": []
+   }
+  }
+ ],
+ "full_test_sets_live": {
+  "librispeech-clean": {
+   "minutes": 10.1,
+   "Rapid": [
+    98.6,
+    97.6
+   ],
+   "Mix": [
+    97.1,
+    95.8
+   ],
+   "Enhanced": [
+    98.4,
+    97.1
+   ]
+  },
+  "librispeech-other": {
+   "minutes": 10.0,
+   "Rapid": [
+    94.6,
+    93.4
+   ],
+   "Mix": [
+    94.6,
+    93.9
+   ],
+   "Enhanced": [
+    95.4,
+    94.1
+   ]
+  },
+  "earnings22": {
+   "minutes": 10.1,
+   "Rapid": [
+    85.1,
+    84.4
+   ],
+   "Mix": [
+    86.8,
+    84.7
+   ],
+   "Enhanced": [
+    77.2,
+    76.7
+   ]
+  },
+  "ami": {
+   "minutes": 10.1,
+   "Rapid": [
+    89.1,
+    86.0
+   ],
+   "Mix": [
+    88.9,
+    88.2
+   ],
+   "Enhanced": [
+    85.6,
+    82.9
+   ]
+  },
+  "tedlium": {
+   "minutes": 11.4,
+   "Rapid": [
+    97.0,
+    96.1
+   ],
+   "Mix": [
+    95.5,
+    94.6
+   ],
+   "Enhanced": [
+    98.1,
+    97.0
+   ]
+  }
+ },
+ "scoring": "score_english.py",
+ "date": "2026-12-25"
+}

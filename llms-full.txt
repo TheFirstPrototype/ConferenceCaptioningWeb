@@ -29,6 +29,15 @@ Conference Captioning is the fastest live translation and transcription software
 - **Ultra-Low Latency & High Accuracy**: Employs cutting-edge speech models to achieve sub-1000ms latency and high accuracy with punctuation.
 - **Multilingual Support**: Supports simultaneous translation to up to 5 languages with a pool of 50+ languages to choose from.
 
+### Measured accuracy and delay
+Source: the public benchmark at https://conferencecaptioning.com/benchmark/ (audio, reference transcripts, each engine's captions and the scoring script are downloadable, so every number can be checked).
+- **Clear read English, newest test**: the Rapid engine captioned 99.65% of the words correctly (2 errors in 573 words) over 3 minutes 42 seconds of public LibriSpeech test-clean audio, played in real time on an Apple M4. The Enhanced engine scored 99.13% and the Mix engine 98.08% on the same stretch. This stretch was chosen after seeing results, so it is a favourable one: on the full 10-minute file the Rapid engine scored 98.6%.
+- **News conference**: 97.2% for the Mix engine and 95.2% for the Rapid engine on 2 minutes 53 seconds of a real NASA news conference (several speakers, technical terms, unusual names).
+- **Harder audio**: on 10-minute samples of public test sets, accuracy was about 94-95% on harder read speech, 95-98% on TED talks, and about 77-89% on company earnings calls and headset meeting recordings. No engine reached 99% over a full 10-minute set.
+- **Scoring**: word accuracy = 100% minus the word error rate; spelling variants (colour/color, thirty/30, I've/I have) count as correct, word endings and sound-alikes count as errors.
+- **Caption delay**: 0.60 s average per word and 1.04 s at the 95th percentile for the Rapid engine (Mix: 3.85 s average, it waits for pauses), measured on one NASA clip.
+- **Limits**: all results are from our own engines on public audio on one Mac. We have not benchmarked other captioning products, so no "fastest" or "most accurate" ranking is claimed.
+
 ### Simple 3-Step Flow
 1. **Step 1 (Setup)**: Organizers use the application to generate a QR code and tap a single button to start capturing audio from their sound board or mic.
 2. **Step 2 (View)**: Attendees scan the QR code and tap "Get Live Captions" to view live, scrolling captions or translations on their mobile web browser.
